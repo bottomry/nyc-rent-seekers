@@ -31,3 +31,4 @@ data/processed/
 *.egg-info/
 .coverage
 htmlcov/
+.wrangler/

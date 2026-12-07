@@ -1,4 +1,10 @@
 import { mountProtectionView } from "./components/ProtectionView";
+
+// Redirect legacy GitHub Pages mirror to canonical host while preserving query & hash.
+if (typeof location !== "undefined" && location.hostname === "bottomry.github.io") {
+  const rel = location.pathname.replace(/^\/nyc-rent-seekers\/?/, "");
+  location.replace(`https://jimdc.com/nyc-rent-seekers/${rel}${location.search}${location.hash}`);
+}
 /**
  * Hub app shell: citywide NYCHA footprints + metric map + rankings + area drawers.
  * Leads with the market-rent wedge when a comparison exists; build stats stay in status.json.

@@ -44,6 +44,7 @@ web-build:
 	@if [ -d web/public/data/hud_safmr ]; then mkdir -p dist/app/data/hud_safmr && cp -R web/public/data/hud_safmr/. dist/app/data/hud_safmr/; fi
 	@if [ -d web/public/data/zori ]; then mkdir -p dist/app/data/zori && cp -R web/public/data/zori/. dist/app/data/zori/; fi
 	@if [ -d web/public/data/nychvs ]; then mkdir -p dist/app/data/nychvs && cp -R web/public/data/nychvs/. dist/app/data/nychvs/; fi
+	@if [ -d web/public/data/protection ]; then mkdir -p dist/app/data/protection && cp -R web/public/data/protection/. dist/app/data/protection/; fi
 	@if [ -d web/public/data/comparisons ]; then mkdir -p dist/app/data/comparisons && cp -R web/public/data/comparisons/. dist/app/data/comparisons/; fi
 	@if [ -f web/public/data/demo-bundle.json ]; then mkdir -p dist/app/data && cp web/public/data/demo-bundle.json dist/app/data/; fi
 	@if [ -f web/public/status.json ]; then cp web/public/status.json dist/app/status.json; \
@@ -102,6 +103,7 @@ test: test-isolation
 	@node tests/browser/visible-uncertainty.mjs
 	@node tests/browser/drawer-difference-precision.mjs
 	@node tests/browser/neighborhood-state.mjs
+	@node tests/browser/intuition-pumps.mjs
 	@node scripts/static-edge-load.mjs
 
 test-isolation:
