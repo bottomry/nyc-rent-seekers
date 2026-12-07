@@ -1,0 +1,3494 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T19:59:34Z",
+  "source_artifacts": {
+    "nychvs_2023_occupied": {
+      "vintage": "2023",
+      "url": "https://home4.nyc.gov/assets/hpd/data/occupied_puf_23.csv",
+      "sha256": "a3ea29294d9198f3a267b5e7e9db5106290d0a0687fdb8c1fd1bd1f65dd90776"
+    },
+    "nychvs_2023_allunits": {
+      "vintage": "2023",
+      "url": "https://home4.nyc.gov/assets/hpd/data/allunits_puf_23.csv",
+      "sha256": "afee0ffbba8cc59369c18dac90a733c16517af181a5da5f5f245141fcd14da02"
+    },
+    "hud_picture_2025": {
+      "vintage": "2025",
+      "url": "https://www.huduser.gov/portal/datasets/assthsg.html",
+      "sha256": "8afaba8770146ce15c7af071b264ca4f16ac251fc75aa60c7143309798c9497c"
+    },
+    "nychvs_2017_occupied": {
+      "vintage": "2017",
+      "url": "https://www2.census.gov/programs-surveys/nychvs/datasets/2017/microdata/uf_17_occ_web_b.txt",
+      "sha256": "6c43bb273a58fcf681d5a0a80070e95a8349d36df3398d65b9be9c7e7e86d124"
+    },
+    "nychvs_2021_occupied": {
+      "vintage": "2021",
+      "url": "https://www2.census.gov/programs-surveys/nychvs/datasets/2021/microdata/occupied_puf_21.csv",
+      "sha256": "51b1e886bb61ff2ce3787e90dc8c58ccf523629dde108156dcc004d479740cf4"
+    },
+    "nychvs_2021_allunits": {
+      "vintage": "2021",
+      "url": "https://www2.census.gov/programs-surveys/nychvs/datasets/2021/microdata/allunits_puf_21.csv",
+      "sha256": "0b5a58855f65e88f610188d33076a1e86806dccfae037810911bb77f91185b74"
+    },
+    "housing_connect_lotteries": {
+      "vintage": "2020–2026",
+      "url": "https://data.cityofnewyork.us/Housing-Development/Advertised-Lotteries-on-Housing-Connect-by-Lottery/vy5i-a666",
+      "sha256": "bc899b1fd1a7a61bf46230ddb22bf27c4f5784ea1179a5de0b5cb696aede1383"
+    }
+  },
+  "by_geography": {
+    "nyc": {
+      "tot_stock": 2323523,
+      "tot_leases_2022": 325432,
+      "groups": {
+        "public_housing": {
+          "n": 553,
+          "stock_hh": 137898,
+          "stock_pct": 5.9,
+          "leases22_hh": 4664,
+          "leases22_pct": 1.4,
+          "annual_turnover_pct": 3.4,
+          "vacancy_pct": 1.44,
+          "med_tenure": 16,
+          "pct_10p": 69.5,
+          "pct_20p": 44.8,
+          "eras": {
+            "all": {
+              "val": 553,
+              "lo": 500,
+              "hi": 606,
+              "n": 550,
+              "hh": 137284
+            },
+            "pre2000": {
+              "val": 500,
+              "lo": 413,
+              "hi": 587,
+              "n": 193,
+              "hh": 48184
+            },
+            "2000_2015": {
+              "val": 590,
+              "lo": 477,
+              "hi": 703,
+              "n": 223,
+              "hh": 54381
+            },
+            "2016_2020": {
+              "val": 500,
+              "lo": 408,
+              "hi": 592,
+              "n": 93,
+              "hh": 23492
+            },
+            "2021_2023": {
+              "val": 600,
+              "lo": 287,
+              "hi": 913,
+              "n": 41,
+              "hh": 11228
+            }
+          },
+          "income": {
+            "p25": 9864,
+            "p50": 21000,
+            "p75": 40000,
+            "lt50": 79.3,
+            "ge100": 4.9,
+            "ge150": 2.1,
+            "ge200": 1.0
+          },
+          "maintenance": {
+            "pct_3plus": 47.0,
+            "noheat": 44.0,
+            "leaks": 39.3,
+            "rodents": 22.2,
+            "mold": 34.3
+          },
+          "space": {
+            "spare_pct": 27.3,
+            "one_in_2p": 21.2,
+            "crowd_pct": 5.1,
+            "match_pct": 67.6
+          }
+        },
+        "rent_controlled": {
+          "n": 125,
+          "stock_hh": 22921,
+          "stock_pct": 1.0,
+          "leases22_hh": 471,
+          "leases22_pct": 0.1,
+          "annual_turnover_pct": 2.1,
+          "vacancy_pct": 0.0,
+          "med_tenure": 53,
+          "pct_10p": 85.9,
+          "pct_20p": 76.7,
+          "eras": {
+            "all": {
+              "val": 1197,
+              "lo": 857,
+              "hi": 1537,
+              "n": 123,
+              "hh": 22469
+            },
+            "pre2000": {
+              "val": 1029,
+              "lo": 772,
+              "hi": 1286,
+              "n": 105,
+              "hh": 17295
+            },
+            "2000_2015": {
+              "val": 1438,
+              "lo": 1218,
+              "hi": 1658,
+              "n": 11,
+              "hh": 3201
+            },
+            "2016_2020": {
+              "val": 1800,
+              "lo": 1749,
+              "hi": 1851,
+              "n": 6,
+              "hh": 1715
+            },
+            "2021_2023": {
+              "val": 2150,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 258
+            }
+          },
+          "income": {
+            "p25": 12481,
+            "p50": 49400,
+            "p75": 86000,
+            "lt50": 50.1,
+            "ge100": 23.3,
+            "ge150": 13.5,
+            "ge200": 5.3
+          },
+          "maintenance": {
+            "pct_3plus": 39.0,
+            "noheat": 30.3,
+            "leaks": 42.9,
+            "rodents": 29.8,
+            "mold": 15.1
+          },
+          "space": {
+            "spare_pct": 28.1,
+            "one_in_2p": 25.4,
+            "crowd_pct": 8.1,
+            "match_pct": 63.8
+          }
+        },
+        "section8_voucher": {
+          "n": 562,
+          "stock_hh": 168131,
+          "stock_pct": 7.2,
+          "leases22_hh": 8997,
+          "leases22_pct": 2.8,
+          "annual_turnover_pct": 5.4,
+          "vacancy_pct": null,
+          "med_tenure": 13,
+          "pct_10p": 62.1,
+          "pct_20p": 33.0,
+          "eras": {
+            "all": {
+              "val": 1475,
+              "lo": 1403,
+              "hi": 1547,
+              "n": 543,
+              "hh": 161474
+            },
+            "pre2000": {
+              "val": 1279,
+              "lo": 1053,
+              "hi": 1505,
+              "n": 140,
+              "hh": 38368
+            },
+            "2000_2015": {
+              "val": 1491,
+              "lo": 1347,
+              "hi": 1635,
+              "n": 259,
+              "hh": 75957
+            },
+            "2016_2020": {
+              "val": 1625,
+              "lo": 1266,
+              "hi": 1984,
+              "n": 97,
+              "hh": 33139
+            },
+            "2021_2023": {
+              "val": 1760,
+              "lo": 1407,
+              "hi": 2113,
+              "n": 47,
+              "hh": 14009
+            }
+          },
+          "income": {
+            "p25": 9600,
+            "p50": 20400,
+            "p75": 42468,
+            "lt50": 79.0,
+            "ge100": 5.1,
+            "ge150": 1.6,
+            "ge200": 0.7
+          },
+          "maintenance": {
+            "pct_3plus": 23.0,
+            "noheat": 24.9,
+            "leaks": 21.3,
+            "rodents": 31.5,
+            "mold": 15.1
+          },
+          "space": {
+            "spare_pct": 14.5,
+            "one_in_2p": 10.9,
+            "crowd_pct": 5.8,
+            "match_pct": 79.7
+          }
+        },
+        "rent_stabilized": {
+          "n": 2839,
+          "stock_hh": 856651,
+          "stock_pct": 36.9,
+          "leases22_hh": 88407,
+          "leases22_pct": 27.2,
+          "annual_turnover_pct": 10.3,
+          "vacancy_pct": 0.98,
+          "med_tenure": 7,
+          "pct_10p": 43.7,
+          "pct_20p": 24.5,
+          "eras": {
+            "all": {
+              "val": 1590,
+              "lo": 1560,
+              "hi": 1620,
+              "n": 2574,
+              "hh": 777712
+            },
+            "pre2000": {
+              "val": 1242,
+              "lo": 1189,
+              "hi": 1295,
+              "n": 559,
+              "hh": 160241
+            },
+            "2000_2015": {
+              "val": 1447,
+              "lo": 1395,
+              "hi": 1499,
+              "n": 882,
+              "hh": 262748
+            },
+            "2016_2020": {
+              "val": 1795,
+              "lo": 1742,
+              "hi": 1848,
+              "n": 660,
+              "hh": 208373
+            },
+            "2021_2023": {
+              "val": 1992,
+              "lo": 1886,
+              "hi": 2098,
+              "n": 473,
+              "hh": 146351
+            }
+          },
+          "income": {
+            "p25": 30000,
+            "p50": 67000,
+            "p75": 119200,
+            "lt50": 38.5,
+            "ge100": 32.9,
+            "ge150": 17.8,
+            "ge200": 10.7
+          },
+          "maintenance": {
+            "pct_3plus": 26.9,
+            "noheat": 24.9,
+            "leaks": 26.0,
+            "rodents": 27.6,
+            "mold": 15.0
+          },
+          "space": {
+            "spare_pct": 7.6,
+            "one_in_2p": 6.1,
+            "crowd_pct": 14.1,
+            "match_pct": 78.3
+          }
+        },
+        "other_regulated": {
+          "n": 175,
+          "stock_hh": 31610,
+          "stock_pct": 1.4,
+          "leases22_hh": 2745,
+          "leases22_pct": 0.8,
+          "annual_turnover_pct": 8.7,
+          "vacancy_pct": 0.46,
+          "med_tenure": 12,
+          "pct_10p": 58.1,
+          "pct_20p": 25.8,
+          "eras": {
+            "all": {
+              "val": 1367,
+              "lo": 1229,
+              "hi": 1505,
+              "n": 175,
+              "hh": 31610
+            },
+            "pre2000": {
+              "val": 1080,
+              "lo": 341,
+              "hi": 1819,
+              "n": 33,
+              "hh": 6262
+            },
+            "2000_2015": {
+              "val": 1320,
+              "lo": 865,
+              "hi": 1775,
+              "n": 79,
+              "hh": 14064
+            },
+            "2016_2020": {
+              "val": 1620,
+              "lo": 1424,
+              "hi": 1816,
+              "n": 37,
+              "hh": 6576
+            },
+            "2021_2023": {
+              "val": 1367,
+              "lo": 1135,
+              "hi": 1599,
+              "n": 26,
+              "hh": 4708
+            }
+          },
+          "income": {
+            "p25": 10092,
+            "p50": 42300,
+            "p75": 76895,
+            "lt50": 55.0,
+            "ge100": 18.0,
+            "ge150": 8.6,
+            "ge200": 6.3
+          },
+          "maintenance": {
+            "pct_3plus": 21.7,
+            "noheat": 23.3,
+            "leaks": 23.0,
+            "rodents": 29.0,
+            "mold": 16.1
+          },
+          "space": {
+            "spare_pct": 10.4,
+            "one_in_2p": 8.3,
+            "crowd_pct": 3.3,
+            "match_pct": 86.3
+          }
+        },
+        "unassisted_market": {
+          "n": 2165,
+          "stock_hh": 1012894,
+          "stock_pct": 43.6,
+          "leases22_hh": 210059,
+          "leases22_pct": 64.5,
+          "annual_turnover_pct": 20.7,
+          "vacancy_pct": 1.84,
+          "med_tenure": 3,
+          "pct_10p": 24.0,
+          "pct_20p": 10.6,
+          "eras": {
+            "all": {
+              "val": 2183,
+              "lo": 2105,
+              "hi": 2261,
+              "n": 1703,
+              "hh": 809220
+            },
+            "pre2000": {
+              "val": 1361,
+              "lo": 1130,
+              "hi": 1592,
+              "n": 163,
+              "hh": 72791
+            },
+            "2000_2015": {
+              "val": 1803,
+              "lo": 1723,
+              "hi": 1883,
+              "n": 409,
+              "hh": 208181
+            },
+            "2016_2020": {
+              "val": 2249,
+              "lo": 2144,
+              "hi": 2354,
+              "n": 579,
+              "hh": 284917
+            },
+            "2021_2023": {
+              "val": 2848,
+              "lo": 2677,
+              "hi": 3019,
+              "n": 552,
+              "hh": 243331
+            }
+          },
+          "income": {
+            "p25": 50000,
+            "p50": 100000,
+            "p75": 180000,
+            "lt50": 24.0,
+            "ge100": 50.4,
+            "ge150": 33.6,
+            "ge200": 21.7
+          },
+          "maintenance": {
+            "pct_3plus": 11.8,
+            "noheat": 12.2,
+            "leaks": 14.2,
+            "rodents": 14.6,
+            "mold": 6.0
+          },
+          "space": {
+            "spare_pct": 13.6,
+            "one_in_2p": 8.2,
+            "crowd_pct": 6.1,
+            "match_pct": 80.3
+          }
+        }
+      }
+    },
+    "manhattan": {
+      "tot_stock": 613344,
+      "tot_leases_2022": 108508,
+      "groups": {
+        "public_housing": {
+          "n": 159,
+          "stock_hh": 43156,
+          "stock_pct": 7.0,
+          "leases22_hh": 2033,
+          "leases22_pct": 1.9,
+          "annual_turnover_pct": 4.7,
+          "vacancy_pct": 0.9,
+          "med_tenure": 19,
+          "pct_10p": 72.3,
+          "pct_20p": 49.5,
+          "eras": {
+            "all": {
+              "val": 521,
+              "lo": 422,
+              "hi": 620,
+              "n": 159,
+              "hh": 43156
+            },
+            "pre2000": {
+              "val": 560,
+              "lo": 422,
+              "hi": 698,
+              "n": 61,
+              "hh": 17064
+            },
+            "2000_2015": {
+              "val": 625,
+              "lo": 281,
+              "hi": 969,
+              "n": 63,
+              "hh": 15949
+            },
+            "2016_2020": {
+              "val": 408,
+              "lo": 307,
+              "hi": 509,
+              "n": 23,
+              "hh": 6436
+            },
+            "2021_2023": {
+              "val": 485,
+              "lo": 170,
+              "hi": 800,
+              "n": 12,
+              "hh": 3707
+            }
+          },
+          "income": {
+            "p25": 6000,
+            "p50": 16975,
+            "p75": 37000,
+            "lt50": 81.0,
+            "ge100": 4.2,
+            "ge150": 2.1,
+            "ge200": 1.0
+          },
+          "maintenance": {
+            "pct_3plus": 48.8,
+            "noheat": 55.0,
+            "leaks": 44.7,
+            "rodents": 17.2,
+            "mold": 33.7
+          },
+          "space": {
+            "spare_pct": 36.1,
+            "one_in_2p": 28.5,
+            "crowd_pct": 3.7,
+            "match_pct": 60.2
+          }
+        },
+        "rent_controlled": {
+          "n": 60,
+          "stock_hh": 7173,
+          "stock_pct": 1.2,
+          "leases22_hh": 213,
+          "leases22_pct": 0.2,
+          "annual_turnover_pct": 3.0,
+          "vacancy_pct": 0.0,
+          "med_tenure": 54,
+          "pct_10p": 94.8,
+          "pct_20p": 93.3,
+          "eras": {
+            "all": {
+              "val": 1548,
+              "lo": 1181,
+              "hi": 1915,
+              "n": 58,
+              "hh": 6722
+            },
+            "pre2000": {
+              "val": 1585,
+              "lo": 1197,
+              "hi": 1973,
+              "n": 53,
+              "hh": 6398
+            },
+            "2000_2015": {
+              "val": 1425,
+              "lo": null,
+              "hi": null,
+              "n": 3,
+              "hh": 223
+            },
+            "2016_2020": {
+              "val": 645,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 101
+            },
+            "2021_2023": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            }
+          },
+          "income": {
+            "p25": 25000,
+            "p50": 43000,
+            "p75": 121000,
+            "lt50": 50.7,
+            "ge100": 30.4,
+            "ge150": 14.1,
+            "ge200": 13.3
+          },
+          "maintenance": {
+            "pct_3plus": 41.8,
+            "noheat": 27.9,
+            "leaks": 49.9,
+            "rodents": 35.6,
+            "mold": 24.4
+          },
+          "space": {
+            "spare_pct": 36.9,
+            "one_in_2p": 29.1,
+            "crowd_pct": 3.2,
+            "match_pct": 59.9
+          }
+        },
+        "section8_voucher": {
+          "n": 105,
+          "stock_hh": 30496,
+          "stock_pct": 5.0,
+          "leases22_hh": 1760,
+          "leases22_pct": 1.6,
+          "annual_turnover_pct": 5.8,
+          "vacancy_pct": null,
+          "med_tenure": 16,
+          "pct_10p": 65.4,
+          "pct_20p": 47.4,
+          "eras": {
+            "all": {
+              "val": 1320,
+              "lo": 1065,
+              "hi": 1575,
+              "n": 103,
+              "hh": 29893
+            },
+            "pre2000": {
+              "val": 1115,
+              "lo": 775,
+              "hi": 1455,
+              "n": 32,
+              "hh": 8942
+            },
+            "2000_2015": {
+              "val": 1507,
+              "lo": 1000,
+              "hi": 2014,
+              "n": 44,
+              "hh": 12940
+            },
+            "2016_2020": {
+              "val": 975,
+              "lo": 179,
+              "hi": 1771,
+              "n": 17,
+              "hh": 5490
+            },
+            "2021_2023": {
+              "val": 1613,
+              "lo": 827,
+              "hi": 2399,
+              "n": 10,
+              "hh": 2521
+            }
+          },
+          "income": {
+            "p25": 10900,
+            "p50": 22000,
+            "p75": 35748,
+            "lt50": 84.6,
+            "ge100": 3.6,
+            "ge150": 0.6,
+            "ge200": 0.3
+          },
+          "maintenance": {
+            "pct_3plus": 23.3,
+            "noheat": 29.0,
+            "leaks": 19.7,
+            "rodents": 24.4,
+            "mold": 20.4
+          },
+          "space": {
+            "spare_pct": 18.4,
+            "one_in_2p": 17.7,
+            "crowd_pct": 4.3,
+            "match_pct": 77.3
+          }
+        },
+        "rent_stabilized": {
+          "n": 701,
+          "stock_hh": 214996,
+          "stock_pct": 35.1,
+          "leases22_hh": 24212,
+          "leases22_pct": 22.3,
+          "annual_turnover_pct": 11.3,
+          "vacancy_pct": 1.25,
+          "med_tenure": 8,
+          "pct_10p": 47.9,
+          "pct_20p": 37.6,
+          "eras": {
+            "all": {
+              "val": 1725,
+              "lo": 1598,
+              "hi": 1852,
+              "n": 635,
+              "hh": 194042
+            },
+            "pre2000": {
+              "val": 1316,
+              "lo": 1231,
+              "hi": 1401,
+              "n": 227,
+              "hh": 68404
+            },
+            "2000_2015": {
+              "val": 1372,
+              "lo": 1161,
+              "hi": 1583,
+              "n": 143,
+              "hh": 43308
+            },
+            "2016_2020": {
+              "val": 2004,
+              "lo": 1624,
+              "hi": 2384,
+              "n": 130,
+              "hh": 40173
+            },
+            "2021_2023": {
+              "val": 2728,
+              "lo": 2356,
+              "hi": 3100,
+              "n": 135,
+              "hh": 42156
+            }
+          },
+          "income": {
+            "p25": 37000,
+            "p50": 84800,
+            "p75": 157727,
+            "lt50": 31.4,
+            "ge100": 43.1,
+            "ge150": 26.4,
+            "ge200": 18.2
+          },
+          "maintenance": {
+            "pct_3plus": 26.0,
+            "noheat": 23.1,
+            "leaks": 28.1,
+            "rodents": 22.9,
+            "mold": 14.1
+          },
+          "space": {
+            "spare_pct": 9.1,
+            "one_in_2p": 7.0,
+            "crowd_pct": 7.4,
+            "match_pct": 83.5
+          }
+        },
+        "other_regulated": {
+          "n": 38,
+          "stock_hh": 9949,
+          "stock_pct": 1.6,
+          "leases22_hh": 1361,
+          "leases22_pct": 1.3,
+          "annual_turnover_pct": 13.7,
+          "vacancy_pct": 0.59,
+          "med_tenure": 19,
+          "pct_10p": 71.2,
+          "pct_20p": 49.1,
+          "eras": {
+            "all": {
+              "val": 1328,
+              "lo": 722,
+              "hi": 1934,
+              "n": 38,
+              "hh": 9949
+            },
+            "pre2000": {
+              "val": 1328,
+              "lo": 304,
+              "hi": 2352,
+              "n": 15,
+              "hh": 3967
+            },
+            "2000_2015": {
+              "val": 887,
+              "lo": 104,
+              "hi": 1670,
+              "n": 16,
+              "hh": 3195
+            },
+            "2016_2020": {
+              "val": 3135,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 1259
+            },
+            "2021_2023": {
+              "val": 1367,
+              "lo": 0,
+              "hi": 4178,
+              "n": 5,
+              "hh": 1528
+            }
+          },
+          "income": {
+            "p25": 10092,
+            "p50": 58000,
+            "p75": 85000,
+            "lt50": 47.7,
+            "ge100": 16.3,
+            "ge150": 15.4,
+            "ge200": 9.1
+          },
+          "maintenance": {
+            "pct_3plus": 8.5,
+            "noheat": 22.4,
+            "leaks": 27.2,
+            "rodents": 9.7,
+            "mold": 15.0
+          },
+          "space": {
+            "spare_pct": 7.0,
+            "one_in_2p": 1.3,
+            "crowd_pct": 1.0,
+            "match_pct": 92.0
+          }
+        },
+        "unassisted_market": {
+          "n": 777,
+          "stock_hh": 291968,
+          "stock_pct": 47.6,
+          "leases22_hh": 77505,
+          "leases22_pct": 71.4,
+          "annual_turnover_pct": 26.5,
+          "vacancy_pct": 3.52,
+          "med_tenure": 2,
+          "pct_10p": 13.9,
+          "pct_20p": 6.9,
+          "eras": {
+            "all": {
+              "val": 3211,
+              "lo": 3036,
+              "hi": 3386,
+              "n": 564,
+              "hh": 214821
+            },
+            "pre2000": {
+              "val": 1205,
+              "lo": 558,
+              "hi": 1852,
+              "n": 40,
+              "hh": 12497
+            },
+            "2000_2015": {
+              "val": 2350,
+              "lo": 1976,
+              "hi": 2724,
+              "n": 78,
+              "hh": 31077
+            },
+            "2016_2020": {
+              "val": 3109,
+              "lo": 2703,
+              "hi": 3515,
+              "n": 172,
+              "hh": 70330
+            },
+            "2021_2023": {
+              "val": 3640,
+              "lo": 3421,
+              "hi": 3859,
+              "n": 274,
+              "hh": 100916
+            }
+          },
+          "income": {
+            "p25": 80000,
+            "p50": 152500,
+            "p75": 260000,
+            "lt50": 15.0,
+            "ge100": 68.2,
+            "ge150": 52.3,
+            "ge200": 37.7
+          },
+          "maintenance": {
+            "pct_3plus": 9.6,
+            "noheat": 10.3,
+            "leaks": 14.7,
+            "rodents": 10.0,
+            "mold": 4.4
+          },
+          "space": {
+            "spare_pct": 9.0,
+            "one_in_2p": 6.6,
+            "crowd_pct": 2.6,
+            "match_pct": 88.4
+          }
+        }
+      }
+    },
+    "brooklyn": {
+      "tot_stock": 727757,
+      "tot_leases_2022": 114608,
+      "groups": {
+        "public_housing": {
+          "n": 183,
+          "stock_hh": 44712,
+          "stock_pct": 6.1,
+          "leases22_hh": 1410,
+          "leases22_pct": 1.2,
+          "annual_turnover_pct": 3.2,
+          "vacancy_pct": 2.38,
+          "med_tenure": 16,
+          "pct_10p": 69.0,
+          "pct_20p": 46.3,
+          "eras": {
+            "all": {
+              "val": 497,
+              "lo": 421,
+              "hi": 573,
+              "n": 180,
+              "hh": 44098
+            },
+            "pre2000": {
+              "val": 447,
+              "lo": 286,
+              "hi": 608,
+              "n": 68,
+              "hh": 16334
+            },
+            "2000_2015": {
+              "val": 620,
+              "lo": 473,
+              "hi": 767,
+              "n": 70,
+              "hh": 16965
+            },
+            "2016_2020": {
+              "val": 500,
+              "lo": 318,
+              "hi": 682,
+              "n": 29,
+              "hh": 6960
+            },
+            "2021_2023": {
+              "val": 360,
+              "lo": 252,
+              "hi": 468,
+              "n": 13,
+              "hh": 3839
+            }
+          },
+          "income": {
+            "p25": 9600,
+            "p50": 21336,
+            "p75": 38360,
+            "lt50": 80.6,
+            "ge100": 5.8,
+            "ge150": 1.5,
+            "ge200": 1.0
+          },
+          "maintenance": {
+            "pct_3plus": 44.6,
+            "noheat": 38.0,
+            "leaks": 40.2,
+            "rodents": 22.0,
+            "mold": 36.5
+          },
+          "space": {
+            "spare_pct": 29.8,
+            "one_in_2p": 23.1,
+            "crowd_pct": 4.4,
+            "match_pct": 65.8
+          }
+        },
+        "rent_controlled": {
+          "n": 32,
+          "stock_hh": 7927,
+          "stock_pct": 1.1,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": 0.0,
+          "med_tenure": 52,
+          "pct_10p": 85.4,
+          "pct_20p": 71.4,
+          "eras": {
+            "all": {
+              "val": 1163,
+              "lo": 480,
+              "hi": 1846,
+              "n": 32,
+              "hh": 7927
+            },
+            "pre2000": {
+              "val": 748,
+              "lo": 282,
+              "hi": 1214,
+              "n": 29,
+              "hh": 5662
+            },
+            "2000_2015": {
+              "val": 1438,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 1111
+            },
+            "2016_2020": {
+              "val": 1800,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 1154
+            },
+            "2021_2023": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            }
+          },
+          "income": {
+            "p25": 12000,
+            "p50": 53655,
+            "p75": 80000,
+            "lt50": 40.2,
+            "ge100": 22.8,
+            "ge150": 22.1,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 32.5,
+            "noheat": 20.0,
+            "leaks": 35.1,
+            "rodents": 35.0,
+            "mold": 9.3
+          },
+          "space": {
+            "spare_pct": 22.8,
+            "one_in_2p": 22.2,
+            "crowd_pct": 11.5,
+            "match_pct": 65.7
+          }
+        },
+        "section8_voucher": {
+          "n": 169,
+          "stock_hh": 45369,
+          "stock_pct": 6.2,
+          "leases22_hh": 1239,
+          "leases22_pct": 1.1,
+          "annual_turnover_pct": 2.7,
+          "vacancy_pct": null,
+          "med_tenure": 15,
+          "pct_10p": 66.2,
+          "pct_20p": 32.4,
+          "eras": {
+            "all": {
+              "val": 1453,
+              "lo": 1227,
+              "hi": 1679,
+              "n": 165,
+              "hh": 43848
+            },
+            "pre2000": {
+              "val": 1275,
+              "lo": 970,
+              "hi": 1580,
+              "n": 43,
+              "hh": 9812
+            },
+            "2000_2015": {
+              "val": 1438,
+              "lo": 1172,
+              "hi": 1704,
+              "n": 82,
+              "hh": 22396
+            },
+            "2016_2020": {
+              "val": 1800,
+              "lo": 1383,
+              "hi": 2217,
+              "n": 28,
+              "hh": 8506
+            },
+            "2021_2023": {
+              "val": 1864,
+              "lo": 431,
+              "hi": 3297,
+              "n": 12,
+              "hh": 3135
+            }
+          },
+          "income": {
+            "p25": 6864,
+            "p50": 17000,
+            "p75": 39600,
+            "lt50": 81.7,
+            "ge100": 3.3,
+            "ge150": 1.6,
+            "ge200": 1.6
+          },
+          "maintenance": {
+            "pct_3plus": 19.6,
+            "noheat": 23.5,
+            "leaks": 23.2,
+            "rodents": 25.1,
+            "mold": 14.7
+          },
+          "space": {
+            "spare_pct": 16.0,
+            "one_in_2p": 10.9,
+            "crowd_pct": 4.3,
+            "match_pct": 79.7
+          }
+        },
+        "rent_stabilized": {
+          "n": 926,
+          "stock_hh": 264276,
+          "stock_pct": 36.3,
+          "leases22_hh": 29465,
+          "leases22_pct": 25.7,
+          "annual_turnover_pct": 11.1,
+          "vacancy_pct": 1.01,
+          "med_tenure": 7,
+          "pct_10p": 42.0,
+          "pct_20p": 23.4,
+          "eras": {
+            "all": {
+              "val": 1643,
+              "lo": 1583,
+              "hi": 1703,
+              "n": 838,
+              "hh": 239835
+            },
+            "pre2000": {
+              "val": 1164,
+              "lo": 1061,
+              "hi": 1267,
+              "n": 178,
+              "hh": 48302
+            },
+            "2000_2015": {
+              "val": 1473,
+              "lo": 1399,
+              "hi": 1547,
+              "n": 275,
+              "hh": 75633
+            },
+            "2016_2020": {
+              "val": 1835,
+              "lo": 1732,
+              "hi": 1938,
+              "n": 224,
+              "hh": 68495
+            },
+            "2021_2023": {
+              "val": 1998,
+              "lo": 1848,
+              "hi": 2148,
+              "n": 161,
+              "hh": 47405
+            }
+          },
+          "income": {
+            "p25": 30030,
+            "p50": 70000,
+            "p75": 120000,
+            "lt50": 35.5,
+            "ge100": 34.3,
+            "ge150": 18.3,
+            "ge200": 12.0
+          },
+          "maintenance": {
+            "pct_3plus": 24.0,
+            "noheat": 25.0,
+            "leaks": 25.4,
+            "rodents": 27.5,
+            "mold": 14.0
+          },
+          "space": {
+            "spare_pct": 8.0,
+            "one_in_2p": 6.1,
+            "crowd_pct": 14.0,
+            "match_pct": 78.0
+          }
+        },
+        "other_regulated": {
+          "n": 71,
+          "stock_hh": 11059,
+          "stock_pct": 1.5,
+          "leases22_hh": 857,
+          "leases22_pct": 0.7,
+          "annual_turnover_pct": 7.7,
+          "vacancy_pct": 0.49,
+          "med_tenure": 12,
+          "pct_10p": 60.7,
+          "pct_20p": 19.1,
+          "eras": {
+            "all": {
+              "val": 1418,
+              "lo": 1044,
+              "hi": 1792,
+              "n": 71,
+              "hh": 11059
+            },
+            "pre2000": {
+              "val": 500,
+              "lo": 0,
+              "hi": 2721,
+              "n": 9,
+              "hh": 1354
+            },
+            "2000_2015": {
+              "val": 1300,
+              "lo": 423,
+              "hi": 2177,
+              "n": 38,
+              "hh": 6248
+            },
+            "2016_2020": {
+              "val": 1606,
+              "lo": 1123,
+              "hi": 2089,
+              "n": 17,
+              "hh": 2341
+            },
+            "2021_2023": {
+              "val": 811,
+              "lo": 0,
+              "hi": 2124,
+              "n": 7,
+              "hh": 1116
+            }
+          },
+          "income": {
+            "p25": 10000,
+            "p50": 48000,
+            "p75": 73000,
+            "lt50": 53.1,
+            "ge100": 15.6,
+            "ge150": 6.4,
+            "ge200": 5.4
+          },
+          "maintenance": {
+            "pct_3plus": 26.8,
+            "noheat": 24.3,
+            "leaks": 29.1,
+            "rodents": 39.5,
+            "mold": 17.4
+          },
+          "space": {
+            "spare_pct": 17.3,
+            "one_in_2p": 16.6,
+            "crowd_pct": 4.0,
+            "match_pct": 78.7
+          }
+        },
+        "unassisted_market": {
+          "n": 661,
+          "stock_hh": 324091,
+          "stock_pct": 44.5,
+          "leases22_hh": 77832,
+          "leases22_pct": 67.9,
+          "annual_turnover_pct": 24.0,
+          "vacancy_pct": 1.37,
+          "med_tenure": 3,
+          "pct_10p": 23.0,
+          "pct_20p": 9.8,
+          "eras": {
+            "all": {
+              "val": 2095,
+              "lo": 2015,
+              "hi": 2175,
+              "n": 510,
+              "hh": 251299
+            },
+            "pre2000": {
+              "val": 1725,
+              "lo": 1235,
+              "hi": 2215,
+              "n": 47,
+              "hh": 19016
+            },
+            "2000_2015": {
+              "val": 1724,
+              "lo": 1565,
+              "hi": 1883,
+              "n": 138,
+              "hh": 72439
+            },
+            "2016_2020": {
+              "val": 2201,
+              "lo": 2011,
+              "hi": 2391,
+              "n": 178,
+              "hh": 88288
+            },
+            "2021_2023": {
+              "val": 2275,
+              "lo": 2161,
+              "hi": 2389,
+              "n": 147,
+              "hh": 71556
+            }
+          },
+          "income": {
+            "p25": 50000,
+            "p50": 91000,
+            "p75": 171550,
+            "lt50": 24.2,
+            "ge100": 47.6,
+            "ge150": 31.9,
+            "ge200": 19.9
+          },
+          "maintenance": {
+            "pct_3plus": 17.3,
+            "noheat": 12.3,
+            "leaks": 17.0,
+            "rodents": 18.0,
+            "mold": 6.8
+          },
+          "space": {
+            "spare_pct": 13.7,
+            "one_in_2p": 7.8,
+            "crowd_pct": 6.6,
+            "match_pct": 79.7
+          }
+        }
+      }
+    },
+    "queens": {
+      "tot_stock": 481021,
+      "tot_leases_2022": 64961,
+      "groups": {
+        "public_housing": {
+          "n": 53,
+          "stock_hh": 13427,
+          "stock_pct": 2.8,
+          "leases22_hh": 226,
+          "leases22_pct": 0.3,
+          "annual_turnover_pct": 1.7,
+          "vacancy_pct": 0.97,
+          "med_tenure": 13,
+          "pct_10p": 71.9,
+          "pct_20p": 33.3,
+          "eras": {
+            "all": {
+              "val": 742,
+              "lo": 417,
+              "hi": 1067,
+              "n": 53,
+              "hh": 13427
+            },
+            "pre2000": {
+              "val": 700,
+              "lo": 0,
+              "hi": 1560,
+              "n": 12,
+              "hh": 2818
+            },
+            "2000_2015": {
+              "val": 625,
+              "lo": 381,
+              "hi": 869,
+              "n": 27,
+              "hh": 7265
+            },
+            "2016_2020": {
+              "val": 588,
+              "lo": 0,
+              "hi": 1388,
+              "n": 10,
+              "hh": 2260
+            },
+            "2021_2023": {
+              "val": 1167,
+              "lo": null,
+              "hi": null,
+              "n": 4,
+              "hh": 1085
+            }
+          },
+          "income": {
+            "p25": 3700,
+            "p50": 21178,
+            "p75": 50000,
+            "lt50": 74.9,
+            "ge100": 7.2,
+            "ge150": 5.5,
+            "ge200": 0.5
+          },
+          "maintenance": {
+            "pct_3plus": 38.7,
+            "noheat": 46.4,
+            "leaks": 25.4,
+            "rodents": 13.3,
+            "mold": 25.9
+          },
+          "space": {
+            "spare_pct": 19.5,
+            "one_in_2p": 16.5,
+            "crowd_pct": 6.3,
+            "match_pct": 74.2
+          }
+        },
+        "rent_controlled": {
+          "n": 19,
+          "stock_hh": 4326,
+          "stock_pct": 0.9,
+          "leases22_hh": 258,
+          "leases22_pct": 0.4,
+          "annual_turnover_pct": 6.0,
+          "vacancy_pct": 0.0,
+          "med_tenure": 56,
+          "pct_10p": 92.7,
+          "pct_20p": 81.6,
+          "eras": {
+            "all": {
+              "val": 798,
+              "lo": 0,
+              "hi": 1628,
+              "n": 19,
+              "hh": 4326
+            },
+            "pre2000": {
+              "val": 748,
+              "lo": 344,
+              "hi": 1152,
+              "n": 15,
+              "hh": 3530
+            },
+            "2000_2015": {
+              "val": 1965,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 479
+            },
+            "2016_2020": {
+              "val": 1987,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 58
+            },
+            "2021_2023": {
+              "val": 2150,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 258
+            }
+          },
+          "income": {
+            "p25": 21960,
+            "p50": 30000,
+            "p75": 50000,
+            "lt50": 68.4,
+            "ge100": 7.4,
+            "ge150": 7.4,
+            "ge200": 6.0
+          },
+          "maintenance": {
+            "pct_3plus": 30.5,
+            "noheat": 27.8,
+            "leaks": 45.5,
+            "rodents": 2.8,
+            "mold": 0.0
+          },
+          "space": {
+            "spare_pct": 32.3,
+            "one_in_2p": 32.3,
+            "crowd_pct": 7.3,
+            "match_pct": 60.4
+          }
+        },
+        "section8_voucher": {
+          "n": 35,
+          "stock_hh": 15803,
+          "stock_pct": 3.3,
+          "leases22_hh": 1777,
+          "leases22_pct": 2.7,
+          "annual_turnover_pct": 11.2,
+          "vacancy_pct": null,
+          "med_tenure": 10,
+          "pct_10p": 53.7,
+          "pct_20p": 19.1,
+          "eras": {
+            "all": {
+              "val": 1738,
+              "lo": 1389,
+              "hi": 2087,
+              "n": 34,
+              "hh": 15547
+            },
+            "pre2000": {
+              "val": 1268,
+              "lo": 518,
+              "hi": 2018,
+              "n": 7,
+              "hh": 2592
+            },
+            "2000_2015": {
+              "val": 1570,
+              "lo": 1376,
+              "hi": 1764,
+              "n": 13,
+              "hh": 6448
+            },
+            "2016_2020": {
+              "val": 1776,
+              "lo": 1310,
+              "hi": 2242,
+              "n": 7,
+              "hh": 3200
+            },
+            "2021_2023": {
+              "val": 2341,
+              "lo": 1181,
+              "hi": 3501,
+              "n": 7,
+              "hh": 3308
+            }
+          },
+          "income": {
+            "p25": 0,
+            "p50": 12012,
+            "p75": 60000,
+            "lt50": 67.6,
+            "ge100": 11.4,
+            "ge150": 1.7,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 4.3,
+            "noheat": 12.8,
+            "leaks": 10.8,
+            "rodents": 35.6,
+            "mold": 7.0
+          },
+          "space": {
+            "spare_pct": 9.9,
+            "one_in_2p": 5.8,
+            "crowd_pct": 8.1,
+            "match_pct": 82.0
+          }
+        },
+        "rent_stabilized": {
+          "n": 474,
+          "stock_hh": 168148,
+          "stock_pct": 35.0,
+          "leases22_hh": 19384,
+          "leases22_pct": 29.8,
+          "annual_turnover_pct": 11.5,
+          "vacancy_pct": 1.35,
+          "med_tenure": 5,
+          "pct_10p": 37.5,
+          "pct_20p": 17.6,
+          "eras": {
+            "all": {
+              "val": 1740,
+              "lo": 1646,
+              "hi": 1834,
+              "n": 419,
+              "hh": 149523
+            },
+            "pre2000": {
+              "val": 1353,
+              "lo": 1238,
+              "hi": 1468,
+              "n": 60,
+              "hh": 19451
+            },
+            "2000_2015": {
+              "val": 1600,
+              "lo": 1523,
+              "hi": 1677,
+              "n": 155,
+              "hh": 55031
+            },
+            "2016_2020": {
+              "val": 1953,
+              "lo": 1846,
+              "hi": 2060,
+              "n": 113,
+              "hh": 43723
+            },
+            "2021_2023": {
+              "val": 1840,
+              "lo": 1508,
+              "hi": 2172,
+              "n": 91,
+              "hh": 31317
+            }
+          },
+          "income": {
+            "p25": 34000,
+            "p50": 72000,
+            "p75": 135000,
+            "lt50": 35.5,
+            "ge100": 38.1,
+            "ge150": 21.6,
+            "ge200": 9.7
+          },
+          "maintenance": {
+            "pct_3plus": 22.9,
+            "noheat": 18.5,
+            "leaks": 22.2,
+            "rodents": 20.0,
+            "mold": 12.8
+          },
+          "space": {
+            "spare_pct": 7.5,
+            "one_in_2p": 6.4,
+            "crowd_pct": 18.4,
+            "match_pct": 74.1
+          }
+        },
+        "other_regulated": {
+          "n": 15,
+          "stock_hh": 2852,
+          "stock_pct": 0.6,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": 1.35,
+          "med_tenure": 8,
+          "pct_10p": 35.5,
+          "pct_20p": 4.7,
+          "eras": {
+            "all": {
+              "val": 1501,
+              "lo": 1047,
+              "hi": 1955,
+              "n": 15,
+              "hh": 2852
+            },
+            "pre2000": {
+              "val": 1584,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 134
+            },
+            "2000_2015": {
+              "val": 1782,
+              "lo": 35,
+              "hi": 3529,
+              "n": 6,
+              "hh": 1516
+            },
+            "2016_2020": {
+              "val": 1308,
+              "lo": 1095,
+              "hi": 1521,
+              "n": 5,
+              "hh": 736
+            },
+            "2021_2023": {
+              "val": 1501,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 467
+            }
+          },
+          "income": {
+            "p25": 2541,
+            "p50": 40000,
+            "p75": 100000,
+            "lt50": 60.1,
+            "ge100": 32.9,
+            "ge150": 16.6,
+            "ge200": 16.6
+          },
+          "maintenance": {
+            "pct_3plus": 24.0,
+            "noheat": 20.7,
+            "leaks": 9.5,
+            "rodents": 24.1,
+            "mold": 29.4
+          },
+          "space": {
+            "spare_pct": 2.4,
+            "one_in_2p": 2.4,
+            "crowd_pct": 13.9,
+            "match_pct": 83.7
+          }
+        },
+        "unassisted_market": {
+          "n": 440,
+          "stock_hh": 259559,
+          "stock_pct": 54.0,
+          "leases22_hh": 41351,
+          "leases22_pct": 63.7,
+          "annual_turnover_pct": 15.9,
+          "vacancy_pct": 0.59,
+          "med_tenure": 4,
+          "pct_10p": 28.8,
+          "pct_20p": 11.9,
+          "eras": {
+            "all": {
+              "val": 2048,
+              "lo": 1908,
+              "hi": 2188,
+              "n": 372,
+              "hh": 220546
+            },
+            "pre2000": {
+              "val": 1091,
+              "lo": 413,
+              "hi": 1769,
+              "n": 42,
+              "hh": 25236
+            },
+            "2000_2015": {
+              "val": 1918,
+              "lo": 1753,
+              "hi": 2083,
+              "n": 98,
+              "hh": 58636
+            },
+            "2016_2020": {
+              "val": 2100,
+              "lo": 1898,
+              "hi": 2302,
+              "n": 146,
+              "hh": 86417
+            },
+            "2021_2023": {
+              "val": 2400,
+              "lo": 2192,
+              "hi": 2608,
+              "n": 86,
+              "hh": 50256
+            }
+          },
+          "income": {
+            "p25": 45000,
+            "p50": 85000,
+            "p75": 157000,
+            "lt50": 27.4,
+            "ge100": 45.3,
+            "ge150": 26.0,
+            "ge200": 13.7
+          },
+          "maintenance": {
+            "pct_3plus": 8.2,
+            "noheat": 10.5,
+            "leaks": 10.1,
+            "rodents": 14.8,
+            "mold": 4.6
+          },
+          "space": {
+            "spare_pct": 18.5,
+            "one_in_2p": 10.4,
+            "crowd_pct": 7.6,
+            "match_pct": 73.9
+          }
+        }
+      }
+    },
+    "bronx": {
+      "tot_stock": 436810,
+      "tot_leases_2022": 32454,
+      "groups": {
+        "public_housing": {
+          "n": 142,
+          "stock_hh": 32590,
+          "stock_pct": 7.5,
+          "leases22_hh": 995,
+          "leases22_pct": 3.1,
+          "annual_turnover_pct": 3.1,
+          "vacancy_pct": 0.85,
+          "med_tenure": 16,
+          "pct_10p": 68.0,
+          "pct_20p": 44.9,
+          "eras": {
+            "all": {
+              "val": 600,
+              "lo": 531,
+              "hi": 669,
+              "n": 142,
+              "hh": 32590
+            },
+            "pre2000": {
+              "val": 546,
+              "lo": 356,
+              "hi": 736,
+              "n": 50,
+              "hh": 11621
+            },
+            "2000_2015": {
+              "val": 600,
+              "lo": 403,
+              "hi": 797,
+              "n": 54,
+              "hh": 12165
+            },
+            "2016_2020": {
+              "val": 633,
+              "lo": 329,
+              "hi": 937,
+              "n": 26,
+              "hh": 6207
+            },
+            "2021_2023": {
+              "val": 730,
+              "lo": 296,
+              "hi": 1164,
+              "n": 12,
+              "hh": 2597
+            }
+          },
+          "income": {
+            "p25": 12600,
+            "p50": 23000,
+            "p75": 48000,
+            "lt50": 76.9,
+            "ge100": 4.3,
+            "ge150": 1.9,
+            "ge200": 1.2
+          },
+          "maintenance": {
+            "pct_3plus": 55.3,
+            "noheat": 39.6,
+            "leaks": 41.1,
+            "rodents": 30.2,
+            "mold": 37.7
+          },
+          "space": {
+            "spare_pct": 18.4,
+            "one_in_2p": 12.7,
+            "crowd_pct": 7.5,
+            "match_pct": 74.1
+          }
+        },
+        "rent_controlled": {
+          "n": 14,
+          "stock_hh": 3494,
+          "stock_pct": 0.8,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": 0.0,
+          "med_tenure": 19,
+          "pct_10p": 60.3,
+          "pct_20p": 48.8,
+          "eras": {
+            "all": {
+              "val": 1153,
+              "lo": 778,
+              "hi": 1528,
+              "n": 14,
+              "hh": 3494
+            },
+            "pre2000": {
+              "val": 1153,
+              "lo": 0,
+              "hi": 2331,
+              "n": 8,
+              "hh": 1705
+            },
+            "2000_2015": {
+              "val": 1038,
+              "lo": null,
+              "hi": null,
+              "n": 4,
+              "hh": 1388
+            },
+            "2016_2020": {
+              "val": 961,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 401
+            },
+            "2021_2023": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            }
+          },
+          "income": {
+            "p25": 6000,
+            "p50": 50210,
+            "p75": 100000,
+            "lt50": 48.8,
+            "ge100": 29.7,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 58.5,
+            "noheat": 62.0,
+            "leaks": 42.8,
+            "rodents": 39.4,
+            "mold": 27.9
+          },
+          "space": {
+            "spare_pct": 16.8,
+            "one_in_2p": 16.8,
+            "crowd_pct": 11.3,
+            "match_pct": 71.9
+          }
+        },
+        "section8_voucher": {
+          "n": 240,
+          "stock_hh": 72244,
+          "stock_pct": 16.5,
+          "leases22_hh": 4222,
+          "leases22_pct": 13.0,
+          "annual_turnover_pct": 5.8,
+          "vacancy_pct": null,
+          "med_tenure": 12,
+          "pct_10p": 59.9,
+          "pct_20p": 31.5,
+          "eras": {
+            "all": {
+              "val": 1475,
+              "lo": 1402,
+              "hi": 1548,
+              "n": 229,
+              "hh": 68235
+            },
+            "pre2000": {
+              "val": 1385,
+              "lo": 1189,
+              "hi": 1581,
+              "n": 56,
+              "hh": 16527
+            },
+            "2000_2015": {
+              "val": 1475,
+              "lo": 1375,
+              "hi": 1575,
+              "n": 113,
+              "hh": 31025
+            },
+            "2016_2020": {
+              "val": 1482,
+              "lo": 959,
+              "hi": 2005,
+              "n": 43,
+              "hh": 15790
+            },
+            "2021_2023": {
+              "val": 1671,
+              "lo": 1266,
+              "hi": 2076,
+              "n": 17,
+              "hh": 4893
+            }
+          },
+          "income": {
+            "p25": 10608,
+            "p50": 21120,
+            "p75": 43000,
+            "lt50": 78.6,
+            "ge100": 5.9,
+            "ge150": 2.0,
+            "ge200": 0.6
+          },
+          "maintenance": {
+            "pct_3plus": 29.5,
+            "noheat": 28.1,
+            "leaks": 23.3,
+            "rodents": 38.0,
+            "mold": 14.9
+          },
+          "space": {
+            "spare_pct": 13.2,
+            "one_in_2p": 9.1,
+            "crowd_pct": 7.0,
+            "match_pct": 79.8
+          }
+        },
+        "rent_stabilized": {
+          "n": 714,
+          "stock_hh": 200804,
+          "stock_pct": 46.0,
+          "leases22_hh": 14945,
+          "leases22_pct": 46.0,
+          "annual_turnover_pct": 7.4,
+          "vacancy_pct": 0.41,
+          "med_tenure": 9,
+          "pct_10p": 47.1,
+          "pct_20p": 18.6,
+          "eras": {
+            "all": {
+              "val": 1350,
+              "lo": 1321,
+              "hi": 1379,
+              "n": 659,
+              "hh": 186287
+            },
+            "pre2000": {
+              "val": 1155,
+              "lo": 1102,
+              "hi": 1208,
+              "n": 93,
+              "hh": 23870
+            },
+            "2000_2015": {
+              "val": 1329,
+              "lo": 1268,
+              "hi": 1390,
+              "n": 301,
+              "hh": 85811
+            },
+            "2016_2020": {
+              "val": 1450,
+              "lo": 1331,
+              "hi": 1569,
+              "n": 181,
+              "hh": 51566
+            },
+            "2021_2023": {
+              "val": 1535,
+              "lo": 1372,
+              "hi": 1698,
+              "n": 84,
+              "hh": 25041
+            }
+          },
+          "income": {
+            "p25": 20000,
+            "p50": 45000,
+            "p75": 78000,
+            "lt50": 52.5,
+            "ge100": 16.1,
+            "ge150": 5.4,
+            "ge200": 1.8
+          },
+          "maintenance": {
+            "pct_3plus": 34.8,
+            "noheat": 31.8,
+            "leaks": 27.9,
+            "rodents": 38.9,
+            "mold": 19.5
+          },
+          "space": {
+            "spare_pct": 5.6,
+            "one_in_2p": 4.8,
+            "crowd_pct": 18.2,
+            "match_pct": 76.2
+          }
+        },
+        "other_regulated": {
+          "n": 48,
+          "stock_hh": 7482,
+          "stock_pct": 1.7,
+          "leases22_hh": 528,
+          "leases22_pct": 1.6,
+          "annual_turnover_pct": 7.1,
+          "vacancy_pct": 0.0,
+          "med_tenure": 8,
+          "pct_10p": 46.3,
+          "pct_20p": 13.7,
+          "eras": {
+            "all": {
+              "val": 1349,
+              "lo": 1006,
+              "hi": 1692,
+              "n": 48,
+              "hh": 7482
+            },
+            "pre2000": {
+              "val": 1080,
+              "lo": 649,
+              "hi": 1511,
+              "n": 7,
+              "hh": 808
+            },
+            "2000_2015": {
+              "val": 1538,
+              "lo": 1137,
+              "hi": 1939,
+              "n": 18,
+              "hh": 3011
+            },
+            "2016_2020": {
+              "val": 1500,
+              "lo": 742,
+              "hi": 2258,
+              "n": 12,
+              "hh": 2145
+            },
+            "2021_2023": {
+              "val": 1011,
+              "lo": 0,
+              "hi": 2436,
+              "n": 11,
+              "hh": 1519
+            }
+          },
+          "income": {
+            "p25": 10860,
+            "p50": 42200,
+            "p75": 64512,
+            "lt50": 66.3,
+            "ge100": 17.4,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 31.0,
+            "noheat": 24.9,
+            "leaks": 14.4,
+            "rodents": 42.2,
+            "mold": 11.1
+          },
+          "space": {
+            "spare_pct": 7.9,
+            "one_in_2p": 7.9,
+            "crowd_pct": 1.5,
+            "match_pct": 90.6
+          }
+        },
+        "unassisted_market": {
+          "n": 215,
+          "stock_hh": 94926,
+          "stock_pct": 21.7,
+          "leases22_hh": 8870,
+          "leases22_pct": 27.3,
+          "annual_turnover_pct": 9.3,
+          "vacancy_pct": 1.76,
+          "med_tenure": 8,
+          "pct_10p": 42.4,
+          "pct_20p": 21.0,
+          "eras": {
+            "all": {
+              "val": 1543,
+              "lo": 1466,
+              "hi": 1620,
+              "n": 195,
+              "hh": 85524
+            },
+            "pre2000": {
+              "val": 1313,
+              "lo": 1000,
+              "hi": 1626,
+              "n": 27,
+              "hh": 12638
+            },
+            "2000_2015": {
+              "val": 1400,
+              "lo": 1137,
+              "hi": 1663,
+              "n": 77,
+              "hh": 35348
+            },
+            "2016_2020": {
+              "val": 1866,
+              "lo": 1668,
+              "hi": 2064,
+              "n": 59,
+              "hh": 24926
+            },
+            "2021_2023": {
+              "val": 1899,
+              "lo": 1684,
+              "hi": 2114,
+              "n": 32,
+              "hh": 12612
+            }
+          },
+          "income": {
+            "p25": 35000,
+            "p50": 67400,
+            "p75": 95000,
+            "lt50": 38.8,
+            "ge100": 23.8,
+            "ge150": 9.0,
+            "ge200": 4.6
+          },
+          "maintenance": {
+            "pct_3plus": 14.8,
+            "noheat": 24.2,
+            "leaks": 16.8,
+            "rodents": 17.3,
+            "mold": 11.3
+          },
+          "space": {
+            "spare_pct": 14.6,
+            "one_in_2p": 8.2,
+            "crowd_pct": 10.3,
+            "match_pct": 75.1
+          }
+        }
+      }
+    },
+    "staten_island": {
+      "tot_stock": 64591,
+      "tot_leases_2022": 4901,
+      "groups": {
+        "public_housing": {
+          "n": 16,
+          "stock_hh": 4013,
+          "stock_pct": 6.2,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": 3.96,
+          "med_tenure": 9,
+          "pct_10p": 48.0,
+          "pct_20p": 13.2,
+          "eras": {
+            "all": {
+              "val": 524,
+              "lo": 268,
+              "hi": 780,
+              "n": 16,
+              "hh": 4013
+            },
+            "pre2000": {
+              "val": 700,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 347
+            },
+            "2000_2015": {
+              "val": 524,
+              "lo": 353,
+              "hi": 695,
+              "n": 9,
+              "hh": 2037
+            },
+            "2016_2020": {
+              "val": 284,
+              "lo": 0,
+              "hi": 1215,
+              "n": 5,
+              "hh": 1629
+            },
+            "2021_2023": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            }
+          },
+          "income": {
+            "p25": 10264,
+            "p50": 12000,
+            "p75": 35708,
+            "lt50": 79.6,
+            "ge100": 0.0,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 13.8,
+            "noheat": 20.0,
+            "leaks": 4.1,
+            "rodents": 42.1,
+            "mold": 15.8
+          },
+          "space": {
+            "spare_pct": 4.4,
+            "one_in_2p": 4.4,
+            "crowd_pct": 4.5,
+            "match_pct": 91.1
+          }
+        },
+        "rent_controlled": {
+          "n": 0,
+          "stock_hh": 0,
+          "stock_pct": 0.0,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": null,
+          "med_tenure": null,
+          "pct_10p": 0.0,
+          "pct_20p": 0.0,
+          "eras": {
+            "all": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            },
+            "pre2000": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            },
+            "2000_2015": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            },
+            "2016_2020": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            },
+            "2021_2023": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            }
+          },
+          "income": {
+            "p25": null,
+            "p50": null,
+            "p75": null,
+            "lt50": 0.0,
+            "ge100": 0.0,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": null,
+            "noheat": 0.0,
+            "leaks": 0.0,
+            "rodents": 0.0,
+            "mold": 0.0
+          },
+          "space": {
+            "spare_pct": 0.0,
+            "one_in_2p": 0.0,
+            "crowd_pct": 0.0,
+            "match_pct": 100.0
+          }
+        },
+        "section8_voucher": {
+          "n": 13,
+          "stock_hh": 4219,
+          "stock_pct": 6.5,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": null,
+          "med_tenure": 11,
+          "pct_10p": 63.8,
+          "pct_20p": 11.8,
+          "eras": {
+            "all": {
+              "val": 2181,
+              "lo": 1636,
+              "hi": 2726,
+              "n": 12,
+              "hh": 3950
+            },
+            "pre2000": {
+              "val": 230,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 496
+            },
+            "2000_2015": {
+              "val": 2181,
+              "lo": 2131,
+              "hi": 2231,
+              "n": 7,
+              "hh": 3149
+            },
+            "2016_2020": {
+              "val": 2185,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 154
+            },
+            "2021_2023": {
+              "val": 1670,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 152
+            }
+          },
+          "income": {
+            "p25": 11160,
+            "p50": 28092,
+            "p75": 55000,
+            "lt50": 58.9,
+            "ge100": 0.0,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 19.0,
+            "noheat": 1.8,
+            "leaks": 17.1,
+            "rodents": 24.8,
+            "mold": 17.1
+          },
+          "space": {
+            "spare_pct": 9.5,
+            "one_in_2p": 9.5,
+            "crowd_pct": 1.8,
+            "match_pct": 88.7
+          }
+        },
+        "rent_stabilized": {
+          "n": 24,
+          "stock_hh": 8427,
+          "stock_pct": 13.0,
+          "leases22_hh": 401,
+          "leases22_pct": 8.2,
+          "annual_turnover_pct": 4.8,
+          "vacancy_pct": 1.94,
+          "med_tenure": 7,
+          "pct_10p": 29.3,
+          "pct_20p": 2.5,
+          "eras": {
+            "all": {
+              "val": 1644,
+              "lo": 1152,
+              "hi": 2136,
+              "n": 23,
+              "hh": 8026
+            },
+            "pre2000": {
+              "val": 934,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 215
+            },
+            "2000_2015": {
+              "val": 1219,
+              "lo": 896,
+              "hi": 1542,
+              "n": 8,
+              "hh": 2965
+            },
+            "2016_2020": {
+              "val": 1701,
+              "lo": 1436,
+              "hi": 1966,
+              "n": 12,
+              "hh": 4416
+            },
+            "2021_2023": {
+              "val": 2060,
+              "lo": null,
+              "hi": null,
+              "n": 2,
+              "hh": 431
+            }
+          },
+          "income": {
+            "p25": 21600,
+            "p50": 75000,
+            "p75": 100000,
+            "lt50": 41.5,
+            "ge100": 29.9,
+            "ge150": 7.8,
+            "ge200": 7.8
+          },
+          "maintenance": {
+            "pct_3plus": 21.8,
+            "noheat": 38.0,
+            "leaks": 22.4,
+            "rodents": 32.8,
+            "mold": 10.2
+          },
+          "space": {
+            "spare_pct": 7.3,
+            "one_in_2p": 7.3,
+            "crowd_pct": 5.7,
+            "match_pct": 87.0
+          }
+        },
+        "other_regulated": {
+          "n": 3,
+          "stock_hh": 268,
+          "stock_pct": 0.4,
+          "leases22_hh": 0,
+          "leases22_pct": 0.0,
+          "annual_turnover_pct": 0.0,
+          "vacancy_pct": 0.0,
+          "med_tenure": 7,
+          "pct_10p": 35.5,
+          "pct_20p": 0.0,
+          "eras": {
+            "all": {
+              "val": 1400,
+              "lo": null,
+              "hi": null,
+              "n": 3,
+              "hh": 268
+            },
+            "pre2000": {
+              "val": null,
+              "lo": null,
+              "hi": null,
+              "n": 0,
+              "hh": 0
+            },
+            "2000_2015": {
+              "val": 1400,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 95
+            },
+            "2016_2020": {
+              "val": 1572,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 95
+            },
+            "2021_2023": {
+              "val": 200,
+              "lo": null,
+              "hi": null,
+              "n": 1,
+              "hh": 78
+            }
+          },
+          "income": {
+            "p25": 0,
+            "p50": 85000,
+            "p75": 120000,
+            "lt50": 35.5,
+            "ge100": 35.5,
+            "ge150": 0.0,
+            "ge200": 0.0
+          },
+          "maintenance": {
+            "pct_3plus": 0.0,
+            "noheat": 0.0,
+            "leaks": 0.0,
+            "rodents": 0.0,
+            "mold": 0.0
+          },
+          "space": {
+            "spare_pct": 0.0,
+            "one_in_2p": 0.0,
+            "crowd_pct": 0.0,
+            "match_pct": 100.0
+          }
+        },
+        "unassisted_market": {
+          "n": 72,
+          "stock_hh": 42351,
+          "stock_pct": 65.6,
+          "leases22_hh": 4500,
+          "leases22_pct": 91.8,
+          "annual_turnover_pct": 10.6,
+          "vacancy_pct": 1.95,
+          "med_tenure": 5,
+          "pct_10p": 31.6,
+          "pct_20p": 10.9,
+          "eras": {
+            "all": {
+              "val": 1981,
+              "lo": 1670,
+              "hi": 2292,
+              "n": 62,
+              "hh": 37031
+            },
+            "pre2000": {
+              "val": 2163,
+              "lo": 781,
+              "hi": 3545,
+              "n": 7,
+              "hh": 3404
+            },
+            "2000_2015": {
+              "val": 1863,
+              "lo": 1451,
+              "hi": 2275,
+              "n": 18,
+              "hh": 10680
+            },
+            "2016_2020": {
+              "val": 2537,
+              "lo": 2066,
+              "hi": 3008,
+              "n": 24,
+              "hh": 14956
+            },
+            "2021_2023": {
+              "val": 1875,
+              "lo": 1422,
+              "hi": 2328,
+              "n": 13,
+              "hh": 7990
+            }
+          },
+          "income": {
+            "p25": 35000,
+            "p50": 80000,
+            "p75": 135000,
+            "lt50": 31.0,
+            "ge100": 40.3,
+            "ge150": 20.5,
+            "ge200": 11.6
+          },
+          "maintenance": {
+            "pct_3plus": 2.6,
+            "noheat": 6.8,
+            "leaks": 9.7,
+            "rodents": 14.1,
+            "mold": 8.0
+          },
+          "space": {
+            "spare_pct": 13.1,
+            "one_in_2p": 8.1,
+            "crowd_pct": 9.2,
+            "match_pct": 77.7
+          }
+        }
+      }
+    }
+  },
+  "hud_administrative": {
+    "bronx": {
+      "Public Housing": {
+        "units": 26927,
+        "tenant_pay": 627,
+        "hud_pay": 1311,
+        "wait_mo": 1,
+        "stay_mo": 292,
+        "hh_income": 25379
+      },
+      "Tenant-Based Section 8": {
+        "units": 46336,
+        "tenant_pay": 576,
+        "hud_pay": 1913,
+        "wait_mo": 86,
+        "stay_mo": 207,
+        "hh_income": 22478
+      },
+      "Housing Choice Vouchers": {
+        "units": 60810,
+        "tenant_pay": 580,
+        "hud_pay": 1910,
+        "wait_mo": 43,
+        "stay_mo": 170,
+        "hh_income": 22812
+      },
+      "Project-Based Section 8": {
+        "units": 16616,
+        "tenant_pay": 538,
+        "hud_pay": 1673,
+        "wait_mo": null,
+        "stay_mo": 235,
+        "hh_income": 22406
+      }
+    },
+    "brooklyn": {
+      "Public Housing": {
+        "units": 36404,
+        "tenant_pay": 656,
+        "hud_pay": 1311,
+        "wait_mo": null,
+        "stay_mo": 294,
+        "hh_income": 26805
+      },
+      "Tenant-Based Section 8": {
+        "units": 34625,
+        "tenant_pay": 575,
+        "hud_pay": 1889,
+        "wait_mo": 49,
+        "stay_mo": 207,
+        "hh_income": 22633
+      },
+      "Housing Choice Vouchers": {
+        "units": 49095,
+        "tenant_pay": 603,
+        "hud_pay": 1892,
+        "wait_mo": 38,
+        "stay_mo": 163,
+        "hh_income": 23960
+      },
+      "Project-Based Section 8": {
+        "units": 16933,
+        "tenant_pay": 565,
+        "hud_pay": 2395,
+        "wait_mo": null,
+        "stay_mo": 228,
+        "hh_income": 23384
+      }
+    },
+    "manhattan": {
+      "Public Housing": {
+        "units": 38759,
+        "tenant_pay": 670,
+        "hud_pay": 1311,
+        "wait_mo": null,
+        "stay_mo": 341,
+        "hh_income": 27616
+      },
+      "Tenant-Based Section 8": {
+        "units": 17696,
+        "tenant_pay": 548,
+        "hud_pay": 1900,
+        "wait_mo": 58,
+        "stay_mo": 206,
+        "hh_income": 22113
+      },
+      "Housing Choice Vouchers": {
+        "units": 25148,
+        "tenant_pay": 563,
+        "hud_pay": 1905,
+        "wait_mo": 40,
+        "stay_mo": 159,
+        "hh_income": 22702
+      },
+      "Project-Based Section 8": {
+        "units": 17328,
+        "tenant_pay": 637,
+        "hud_pay": 3353,
+        "wait_mo": null,
+        "stay_mo": 259,
+        "hh_income": 26441
+      }
+    },
+    "queens": {
+      "Public Housing": {
+        "units": 13799,
+        "tenant_pay": 665,
+        "hud_pay": 1311,
+        "wait_mo": null,
+        "stay_mo": 281,
+        "hh_income": 27287
+      },
+      "Housing Choice Vouchers": {
+        "units": 13740,
+        "tenant_pay": 602,
+        "hud_pay": 1905,
+        "wait_mo": 50,
+        "stay_mo": 158,
+        "hh_income": 23396
+      },
+      "Tenant-Based Section 8": {
+        "units": 11382,
+        "tenant_pay": 601,
+        "hud_pay": 1904,
+        "wait_mo": 51,
+        "stay_mo": 172,
+        "hh_income": 23141
+      },
+      "Project-Based Section 8": {
+        "units": 5682,
+        "tenant_pay": 497,
+        "hud_pay": 1972,
+        "wait_mo": null,
+        "stay_mo": 201,
+        "hh_income": 20558
+      }
+    },
+    "staten_island": {
+      "Public Housing": {
+        "units": 2968,
+        "tenant_pay": 609,
+        "hud_pay": 1311,
+        "wait_mo": 33,
+        "stay_mo": 237,
+        "hh_income": 24828
+      },
+      "Housing Choice Vouchers": {
+        "units": 4111,
+        "tenant_pay": 657,
+        "hud_pay": 1908,
+        "wait_mo": 32,
+        "stay_mo": 141,
+        "hh_income": 24497
+      },
+      "Tenant-Based Section 8": {
+        "units": 3023,
+        "tenant_pay": 680,
+        "hud_pay": 1907,
+        "wait_mo": 38,
+        "stay_mo": 171,
+        "hh_income": 24945
+      },
+      "Project-Based Section 8": {
+        "units": 2852,
+        "tenant_pay": 509,
+        "hud_pay": 1982,
+        "wait_mo": null,
+        "stay_mo": 208,
+        "hh_income": 21722
+      }
+    },
+    "nyc": {
+      "Public Housing": {
+        "units": 118857,
+        "tenant_pay": 654,
+        "hud_pay": 1311,
+        "wait_mo": 4,
+        "stay_mo": 306,
+        "hh_income": 26753
+      },
+      "Housing Choice Vouchers": {
+        "units": 152904,
+        "tenant_pay": 589,
+        "hud_pay": 1903,
+        "wait_mo": 41,
+        "stay_mo": 164,
+        "hh_income": 23260
+      },
+      "Tenant-Based Section 8": {
+        "units": 113062,
+        "tenant_pay": 577,
+        "hud_pay": 1903,
+        "wait_mo": 65,
+        "stay_mo": 202,
+        "hh_income": 22601
+      },
+      "Project-Based Section 8": {
+        "units": 59411,
+        "tenant_pay": 569,
+        "hud_pay": 2412,
+        "wait_mo": null,
+        "stay_mo": 235,
+        "hh_income": 23652
+      }
+    }
+  },
+  "historical_waves": {
+    "nyc": {
+      "2017": {
+        "public_housing": {
+          "median": 500,
+          "recent": 469,
+          "incumbent": 509,
+          "recent_2yr_pct": 8.2,
+          "n": 789
+        },
+        "rent_stabilized": {
+          "median": 1375,
+          "recent": 1640,
+          "incumbent": 1317,
+          "recent_2yr_pct": 19.3,
+          "n": 3912
+        },
+        "rent_controlled": {
+          "median": 1039,
+          "recent": 2520,
+          "incumbent": 980,
+          "recent_2yr_pct": 5.2,
+          "n": 85
+        },
+        "unregulated_market": {
+          "median": 1830,
+          "recent": 2260,
+          "incumbent": 1640,
+          "recent_2yr_pct": 34.9,
+          "n": 3466
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 510,
+          "recent": 565,
+          "incumbent": 514,
+          "recent_2yr_pct": 6.9,
+          "n": 767
+        },
+        "rent_stabilized": {
+          "median": 1490,
+          "recent": 1850,
+          "incumbent": 1438,
+          "recent_2yr_pct": 17.1,
+          "n": 1728
+        },
+        "rent_controlled": {
+          "median": 1034,
+          "recent": null,
+          "incumbent": 1034,
+          "recent_2yr_pct": 0.0,
+          "n": 105
+        },
+        "unregulated_market": {
+          "median": 1875,
+          "recent": 2100,
+          "incumbent": 1800,
+          "recent_2yr_pct": 27.7,
+          "n": 1483
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 588,
+          "recent": 485,
+          "incumbent": 588,
+          "recent_2yr_pct": 6.7,
+          "n": 660
+        },
+        "rent_stabilized": {
+          "median": 1570,
+          "recent": 1989,
+          "incumbent": 1485,
+          "recent_2yr_pct": 21.6,
+          "n": 2889
+        },
+        "rent_controlled": {
+          "median": 1163,
+          "recent": 2150,
+          "incumbent": 1163,
+          "recent_2yr_pct": 2.0,
+          "n": 127
+        },
+        "unregulated_market": {
+          "median": 2115,
+          "recent": 2795,
+          "incumbent": 1950,
+          "recent_2yr_pct": 36.4,
+          "n": 1905
+        }
+      }
+    },
+    "manhattan": {
+      "2017": {
+        "public_housing": {
+          "median": 500,
+          "recent": 320,
+          "incumbent": 501,
+          "recent_2yr_pct": 5.2,
+          "n": 236
+        },
+        "rent_stabilized": {
+          "median": 1536,
+          "recent": 2050,
+          "incumbent": 1410,
+          "recent_2yr_pct": 19.8,
+          "n": 1015
+        },
+        "rent_controlled": {
+          "median": 1000,
+          "recent": 3495,
+          "incumbent": 980,
+          "recent_2yr_pct": 3.9,
+          "n": 51
+        },
+        "unregulated_market": {
+          "median": 3070,
+          "recent": 3200,
+          "incumbent": 2955,
+          "recent_2yr_pct": 48.8,
+          "n": 930
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 460,
+          "recent": 633,
+          "incumbent": 460,
+          "recent_2yr_pct": 4.5,
+          "n": 235
+        },
+        "rent_stabilized": {
+          "median": 1622,
+          "recent": 2343,
+          "incumbent": 1551,
+          "recent_2yr_pct": 12.7,
+          "n": 409
+        },
+        "rent_controlled": {
+          "median": 1068,
+          "recent": null,
+          "incumbent": 1068,
+          "recent_2yr_pct": 0.0,
+          "n": 62
+        },
+        "unregulated_market": {
+          "median": 2735,
+          "recent": 2875,
+          "incumbent": 2700,
+          "recent_2yr_pct": 40.8,
+          "n": 284
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 550,
+          "recent": 485,
+          "incumbent": 550,
+          "recent_2yr_pct": 7.8,
+          "n": 186
+        },
+        "rent_stabilized": {
+          "median": 1694,
+          "recent": 2735,
+          "incumbent": 1441,
+          "recent_2yr_pct": 25.0,
+          "n": 696
+        },
+        "rent_controlled": {
+          "median": 1457,
+          "recent": null,
+          "incumbent": 1457,
+          "recent_2yr_pct": 2.8,
+          "n": 59
+        },
+        "unregulated_market": {
+          "median": 3100,
+          "recent": 3630,
+          "incumbent": 2573,
+          "recent_2yr_pct": 51.8,
+          "n": 593
+        }
+      }
+    },
+    "brooklyn": {
+      "2017": {
+        "public_housing": {
+          "median": 499,
+          "recent": 481,
+          "incumbent": 499,
+          "recent_2yr_pct": 9.3,
+          "n": 266
+        },
+        "rent_stabilized": {
+          "median": 1370,
+          "recent": 1690,
+          "incumbent": 1295,
+          "recent_2yr_pct": 18.5,
+          "n": 1209
+        },
+        "rent_controlled": {
+          "median": 950,
+          "recent": null,
+          "incumbent": 950,
+          "recent_2yr_pct": 0.0,
+          "n": 17
+        },
+        "unregulated_market": {
+          "median": 1622,
+          "recent": 2110,
+          "incumbent": 1475,
+          "recent_2yr_pct": 28.4,
+          "n": 1170
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 525,
+          "recent": 439,
+          "incumbent": 528,
+          "recent_2yr_pct": 8.8,
+          "n": 246
+        },
+        "rent_stabilized": {
+          "median": 1550,
+          "recent": 1850,
+          "incumbent": 1491,
+          "recent_2yr_pct": 19.9,
+          "n": 541
+        },
+        "rent_controlled": {
+          "median": 904,
+          "recent": null,
+          "incumbent": 904,
+          "recent_2yr_pct": 0.0,
+          "n": 21
+        },
+        "unregulated_market": {
+          "median": 1813,
+          "recent": 1977,
+          "incumbent": 1800,
+          "recent_2yr_pct": 22.2,
+          "n": 540
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 512,
+          "recent": 300,
+          "incumbent": 574,
+          "recent_2yr_pct": 5.4,
+          "n": 215
+        },
+        "rent_stabilized": {
+          "median": 1625,
+          "recent": 1998,
+          "incumbent": 1542,
+          "recent_2yr_pct": 23.0,
+          "n": 908
+        },
+        "rent_controlled": {
+          "median": 1163,
+          "recent": null,
+          "incumbent": 1163,
+          "recent_2yr_pct": 0.0,
+          "n": 34
+        },
+        "unregulated_market": {
+          "median": 2068,
+          "recent": 2263,
+          "incumbent": 1913,
+          "recent_2yr_pct": 37.0,
+          "n": 586
+        }
+      }
+    },
+    "queens": {
+      "2017": {
+        "public_housing": {
+          "median": 650,
+          "recent": 792,
+          "incumbent": 650,
+          "recent_2yr_pct": 9.1,
+          "n": 67
+        },
+        "rent_stabilized": {
+          "median": 1480,
+          "recent": 1710,
+          "incumbent": 1437,
+          "recent_2yr_pct": 20.9,
+          "n": 732
+        },
+        "rent_controlled": {
+          "median": 1360,
+          "recent": 1930,
+          "incumbent": 1325,
+          "recent_2yr_pct": 17.9,
+          "n": 14
+        },
+        "unregulated_market": {
+          "median": 1690,
+          "recent": 1830,
+          "incumbent": 1600,
+          "recent_2yr_pct": 30.4,
+          "n": 900
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 672,
+          "recent": 470,
+          "incumbent": 689,
+          "recent_2yr_pct": 2.7,
+          "n": 65
+        },
+        "rent_stabilized": {
+          "median": 1677,
+          "recent": 1925,
+          "incumbent": 1650,
+          "recent_2yr_pct": 22.3,
+          "n": 286
+        },
+        "rent_controlled": {
+          "median": 1020,
+          "recent": null,
+          "incumbent": 1020,
+          "recent_2yr_pct": 0.0,
+          "n": 16
+        },
+        "unregulated_market": {
+          "median": 1825,
+          "recent": 1900,
+          "incumbent": 1800,
+          "recent_2yr_pct": 27.0,
+          "n": 398
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 742,
+          "recent": 1167,
+          "incumbent": 625,
+          "recent_2yr_pct": 8.1,
+          "n": 63
+        },
+        "rent_stabilized": {
+          "median": 1728,
+          "recent": 1950,
+          "incumbent": 1671,
+          "recent_2yr_pct": 24.8,
+          "n": 439
+        },
+        "rent_controlled": {
+          "median": 798,
+          "recent": 2150,
+          "incumbent": 798,
+          "recent_2yr_pct": 6.0,
+          "n": 19
+        },
+        "unregulated_market": {
+          "median": 2048,
+          "recent": 2400,
+          "incumbent": 1950,
+          "recent_2yr_pct": 29.1,
+          "n": 397
+        }
+      }
+    },
+    "bronx": {
+      "2017": {
+        "public_housing": {
+          "median": 500,
+          "recent": 430,
+          "incumbent": 500,
+          "recent_2yr_pct": 9.6,
+          "n": 201
+        },
+        "rent_stabilized": {
+          "median": 1250,
+          "recent": 1330,
+          "incumbent": 1225,
+          "recent_2yr_pct": 18.4,
+          "n": 914
+        },
+        "rent_controlled": {
+          "median": 822,
+          "recent": null,
+          "incumbent": 822,
+          "recent_2yr_pct": 0.0,
+          "n": 3
+        },
+        "unregulated_market": {
+          "median": 1406,
+          "recent": 1418,
+          "incumbent": 1406,
+          "recent_2yr_pct": 31.0,
+          "n": 313
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 550,
+          "recent": 590,
+          "incumbent": 550,
+          "recent_2yr_pct": 8.1,
+          "n": 206
+        },
+        "rent_stabilized": {
+          "median": 1268,
+          "recent": 1560,
+          "incumbent": 1241,
+          "recent_2yr_pct": 13.2,
+          "n": 476
+        },
+        "rent_controlled": {
+          "median": 981,
+          "recent": null,
+          "incumbent": 981,
+          "recent_2yr_pct": 0.0,
+          "n": 6
+        },
+        "unregulated_market": {
+          "median": 1650,
+          "recent": 1725,
+          "incumbent": 1650,
+          "recent_2yr_pct": 19.4,
+          "n": 187
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 640,
+          "recent": 950,
+          "incumbent": 633,
+          "recent_2yr_pct": 7.0,
+          "n": 180
+        },
+        "rent_stabilized": {
+          "median": 1357,
+          "recent": 1550,
+          "incumbent": 1350,
+          "recent_2yr_pct": 15.1,
+          "n": 820
+        },
+        "rent_controlled": {
+          "median": 1038,
+          "recent": null,
+          "incumbent": 1038,
+          "recent_2yr_pct": 0.0,
+          "n": 15
+        },
+        "unregulated_market": {
+          "median": 1538,
+          "recent": 1899,
+          "incumbent": 1519,
+          "recent_2yr_pct": 18.3,
+          "n": 253
+        }
+      }
+    },
+    "staten_island": {
+      "2017": {
+        "public_housing": {
+          "median": 675,
+          "recent": 703,
+          "incumbent": 410,
+          "recent_2yr_pct": 11.3,
+          "n": 19
+        },
+        "rent_stabilized": {
+          "median": 1290,
+          "recent": 1380,
+          "incumbent": 1255,
+          "recent_2yr_pct": 22.7,
+          "n": 42
+        },
+        "rent_controlled": {
+          "median": null,
+          "recent": null,
+          "incumbent": null,
+          "recent_2yr_pct": 0.0,
+          "n": 0
+        },
+        "unregulated_market": {
+          "median": 1320,
+          "recent": 1387,
+          "incumbent": 1250,
+          "recent_2yr_pct": 37.6,
+          "n": 153
+        }
+      },
+      "2021": {
+        "public_housing": {
+          "median": 330,
+          "recent": 1385,
+          "incumbent": 330,
+          "recent_2yr_pct": 13.2,
+          "n": 15
+        },
+        "rent_stabilized": {
+          "median": 1698,
+          "recent": 1622,
+          "incumbent": 1725,
+          "recent_2yr_pct": 37.7,
+          "n": 16
+        },
+        "rent_controlled": {
+          "median": null,
+          "recent": null,
+          "incumbent": null,
+          "recent_2yr_pct": 0.0,
+          "n": 0
+        },
+        "unregulated_market": {
+          "median": 1785,
+          "recent": 2043,
+          "incumbent": 1700,
+          "recent_2yr_pct": 30.8,
+          "n": 74
+        }
+      },
+      "2023": {
+        "public_housing": {
+          "median": 524,
+          "recent": null,
+          "incumbent": 524,
+          "recent_2yr_pct": 0.0,
+          "n": 16
+        },
+        "rent_stabilized": {
+          "median": 1500,
+          "recent": 2060,
+          "incumbent": 1500,
+          "recent_2yr_pct": 8.8,
+          "n": 26
+        },
+        "rent_controlled": {
+          "median": null,
+          "recent": null,
+          "incumbent": null,
+          "recent_2yr_pct": 0.0,
+          "n": 0
+        },
+        "unregulated_market": {
+          "median": 1999,
+          "recent": 1875,
+          "incumbent": 2050,
+          "recent_2yr_pct": 23.6,
+          "n": 76
+        }
+      }
+    }
+  },
+  "housing_connect": {
+    "dataset_id": "vy5i-a666",
+    "title": "NYC HPD Advertised Lotteries on Housing Connect (Rental)",
+    "total_rental_lotteries": 1790,
+    "total_rental_units": 64859,
+    "by_geography": {
+      "nyc": {
+        "lotteries": 1790,
+        "units": 64859,
+        "units_2023_2025": 35850,
+        "cb_pref_lotteries": 410,
+        "nycha_pref_lotteries": 13,
+        "avg_annual_units_2023_2025": 11950,
+        "pct_of_2022_leases": 3.7,
+        "cb_pref_share_pct": 22.9
+      },
+      "manhattan": {
+        "lotteries": 185,
+        "units": 10407,
+        "units_2023_2025": 6012,
+        "cb_pref_lotteries": 55,
+        "nycha_pref_lotteries": 2,
+        "avg_annual_units_2023_2025": 2004,
+        "pct_of_2022_leases": 1.8,
+        "cb_pref_share_pct": 29.7
+      },
+      "brooklyn": {
+        "lotteries": 809,
+        "units": 24352,
+        "units_2023_2025": 13622,
+        "cb_pref_lotteries": 198,
+        "nycha_pref_lotteries": 4,
+        "avg_annual_units_2023_2025": 4541,
+        "pct_of_2022_leases": 4.0,
+        "cb_pref_share_pct": 24.5
+      },
+      "queens": {
+        "lotteries": 343,
+        "units": 13946,
+        "units_2023_2025": 7301,
+        "cb_pref_lotteries": 66,
+        "nycha_pref_lotteries": 1,
+        "avg_annual_units_2023_2025": 2434,
+        "pct_of_2022_leases": 3.7,
+        "cb_pref_share_pct": 19.2
+      },
+      "bronx": {
+        "lotteries": 437,
+        "units": 15150,
+        "units_2023_2025": 8255,
+        "cb_pref_lotteries": 85,
+        "nycha_pref_lotteries": 6,
+        "avg_annual_units_2023_2025": 2752,
+        "pct_of_2022_leases": 8.5,
+        "cb_pref_share_pct": 19.5
+      },
+      "staten_island": {
+        "lotteries": 12,
+        "units": 698,
+        "units_2023_2025": 660,
+        "cb_pref_lotteries": 4,
+        "nycha_pref_lotteries": 0,
+        "avg_annual_units_2023_2025": 220,
+        "pct_of_2022_leases": 4.5,
+        "cb_pref_share_pct": 33.3
+      }
+    },
+    "by_year": {
+      "2020": {
+        "lotteries": 106,
+        "units": 2426
+      },
+      "2021": {
+        "lotteries": 267,
+        "units": 9524
+      },
+      "2022": {
+        "lotteries": 257,
+        "units": 9530
+      },
+      "2023": {
+        "lotteries": 271,
+        "units": 10797
+      },
+      "2024": {
+        "lotteries": 316,
+        "units": 11897
+      },
+      "2025": {
+        "lotteries": 299,
+        "units": 13156
+      },
+      "2026": {
+        "lotteries": 274,
+        "units": 7529
+      }
+    },
+    "scope_note": "Counts advertised rental lottery units on Housing Connect. Advertised units are not unique households or applications; community-board and municipal preferences reserve shares within listed lotteries."
+  }
+}

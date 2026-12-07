@@ -20,6 +20,7 @@ def test_public_status_and_license_are_current():
 
     assert "private prototype" not in public_surface.lower()
     assert "private github" not in public_surface.lower()
+    assert "https://jimdc.com/nyc-rent-seekers/" in readme
     assert "https://bottomry.github.io/nyc-rent-seekers/" in readme
     assert license_text.startswith("MIT License\n")
     assert "private graduation-candidate" not in license_text
@@ -40,7 +41,7 @@ def test_deployable_evidence_bundle_is_public_and_present():
     status = json.loads(status_path.read_text(encoding="utf-8"))
     assert status.get("project") == "nyc-rent-seekers"
     assert status.get("stage") == "public-release"
-    assert status.get("public_url") == "https://bottomry.github.io/nyc-rent-seekers/"
+    assert status.get("public_url") == "https://jimdc.com/nyc-rent-seekers/"
     assert "dashboard_url" not in status
     assert "app_url" not in status
 

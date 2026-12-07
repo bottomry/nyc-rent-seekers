@@ -5,8 +5,9 @@ versus nearby market comparators, with sources, periods, comparison quality, and
 renter context labeled by geography and vintage. New visitors land on **Rents by group**,
 with linked rental protection, household space and housing access comparisons.
 
-**Status:** public open-source project. The production site is published with
-[GitHub Pages](https://bottomry.github.io/nyc-rent-seekers/). The project is
+**Status:** public open-source project. The canonical site is published at
+[jimdc.com/nyc-rent-seekers/](https://jimdc.com/nyc-rent-seekers/) (with
+[GitHub Pages](https://bottomry.github.io/nyc-rent-seekers/) redirecting to it). The project is
 standalone: it does not import, link to, or share infrastructure with another product.
 
 The public-release criteria are in [`docs/PUBLICATION_GATE.md`](docs/PUBLICATION_GATE.md).
