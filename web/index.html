@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="NYC Rent Seekers — how much lower is NYCHA rent than nearby market rent?" />
+    <meta
+      name="description"
+      content="No crisis if the law is on your side — NYCHA rents, tenure lock-in, lease turnover, and pre-tax break-even salary across New York City."
+    />
     <!-- NRS-012 / §12.4 browser hardening: CSP + framing; edge _headers mirror these -->
     <meta
       http-equiv="Content-Security-Policy"
@@ -11,54 +14,254 @@
     />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f4f6fc" />
     <link rel="canonical" href="https://jimdc.com/nyc-rent-seekers/" />
-    <title>NYC Rent Seekers</title>
-    <link rel="stylesheet" href="/src/styles/app.css" />
+    <title>No Crisis If the Law Is on Your Side — NYC Rent Seekers</title>
+    <link rel="stylesheet" href="/src/styles/audit.css" />
   </head>
   <body>
-    <div id="app">
-      <header class="topbar compact">
-        <div class="brand">
-          <h1>NYC Rent Seekers</h1>
-        </div>
-        <p class="thesis short">
-          How much lower is monthly NYCHA rent than nearby market rent at this building?
-        </p>
-        <nav class="view-tabs" data-testid="view-tabs" aria-label="Primary views">
-          <button type="button" class="view-tab" data-view="protection" aria-pressed="false">Rents by group</button>
-          <button type="button" class="view-tab active" data-view="map" data-testid="view-map"
-            aria-pressed="true">Map</button>
-          <button type="button" class="view-tab" data-view="rankings" data-testid="view-rankings"
-            aria-pressed="false">Rankings</button>
-          <button type="button" class="view-tab" data-view="methodology" data-testid="view-methodology"
-            aria-pressed="false">Verify</button>
-        </nav>
+    <div id="paper">
+      <header class="top">
+        <a class="crumb" href="https://jimdc.com/"><strong>James Carroll</strong> <span>/ Housing Fine Print</span></a>
+        <span class="top-meta">2023 Census Housing Survey · 2025–2026 NYCHA Records</span>
       </header>
-      <main class="shell-main" id="shell-main">
-        <section id="protection-host" class="protection-host" hidden aria-label="Rents by protection group"></section>
-        <div id="map-pane" class="map-pane">
-          <div id="map" class="map" role="application" aria-label="NYC rent-wedge map" tabindex="0"></div>
-          <div id="map-legend" class="map-legend" data-testid="map-legend" hidden></div>
-          <div id="touch-preview" class="touch-preview" data-testid="touch-preview" hidden role="status"></div>
-        </div>
-        <div id="rankings-host" class="rankings-host panel" data-testid="rankings-host" hidden></div>
-        <div id="methodology-host" class="methodology-host panel" data-testid="methodology-host" hidden
-          aria-label="Methodology and data health"></div>
-        <aside class="panel side-stack" id="side-panel" aria-label="Development and filters">
-          <div id="search-host" class="search-host sticky-search" data-testid="search-host"></div>
-          <div class="sheet-handle" data-testid="sheet-handle" aria-hidden="true">
-            <button type="button" class="sheet-handle-btn" data-action="toggle-sheet"
-              aria-label="Expand or collapse selection sheet" data-testid="sheet-handle-btn"></button>
+
+      <main>
+        <!-- SECTION 01: THE PRICE CLIFF ACROSS 18TH STREET -->
+        <section class="step" id="step-1" aria-labelledby="h-step1">
+          <p class="micro">01 · 18th Street, Chelsea</p>
+          <h1 id="h-step1">No crisis if the law is on your side.</h1>
+          <p class="lead">
+            Market rent in Chelsea averages $5,953 a month. Across 18th Street at Fulton Houses, NYCHA rent averages $783. Fulton has 944 apartments subsidized by city, state, and federal taxes, and market renters across the street pay $62,040 more a year.
+          </p>
+
+          <div class="street-grid">
+            <div class="street-col">
+              <span class="col-tag">Fulton Houses · NYCHA · 944 Units</span>
+              <div class="big-rent">$783<span>/mo</span></div>
+              <p class="col-copy">
+                Average monthly gross rent across 944 public-housing apartments on 18th Street, subsidized by city, state, and federal budgets.
+              </p>
+            </div>
+            <div class="street-col is-mkt">
+              <span class="col-tag">Chelsea Market-Rate · Same Block</span>
+              <div class="big-rent">$5,953<span>/mo</span></div>
+              <p class="col-copy">
+                Typical market rent on the same block. That is $5,170 more a month, or $62,040 a year paid after tax.
+              </p>
+            </div>
           </div>
-          <div id="product-panel" data-testid="product-panel" aria-live="polite">
-            <p class="muted">Loading rent difference…</p>
+
+          <div class="scale-strip" aria-label="Citywide NYCHA transfer summary">
+            <div class="scale-item">
+              <span class="scale-v accent">$5.05B/yr</span>
+              <span class="scale-k">Implied annual below-market rent discount across 144,517 mapped NYCHA apartments.</span>
+            </div>
+            <div class="scale-item">
+              <span class="scale-v">30 years</span>
+              <span class="scale-k">Average continuous family tenancy in Manhattan NYCHA (27 years citywide).</span>
+            </div>
+            <div class="scale-item">
+              <span class="scale-v">1.9%</span>
+              <span class="scale-k">Share of Manhattan new leases in 2022 that were public housing, vs. 71.4% unassisted market.</span>
+            </div>
           </div>
-          <div id="layer-controls-host"></div>
-          <aside class="source-panel shell-source" id="source-panel" hidden aria-label="Sources"></aside>
-        </aside>
+        </section>
+
+        <!-- SECTION 02: ALLOCATION & ACCESS IN MANHATTAN -->
+        <section class="step" id="step-2" aria-labelledby="h-step2">
+          <p class="micro">02 · Allocation &amp; Access in Manhattan</p>
+          <h2 id="h-step2">Two numbers about Manhattan public housing.</h2>
+          <p class="lead">
+            Try guessing both before checking the 2023 Census survey.
+          </p>
+
+          <div class="guess-grid">
+            <div class="guess-card">
+              <label class="guess-q" for="slider-g1">
+                How many years does the average Manhattan NYCHA family keep its apartment?
+              </label>
+              <div class="guess-readout">
+                <span class="quiet" style="font-size:0.84rem;">Your guess:</span>
+                <span class="guess-val" id="g1-out">8 yrs</span>
+              </div>
+              <div>
+                <input type="range" id="slider-g1" min="1" max="40" step="1" value="8" aria-valuetext="8 years" />
+                <div class="guess-scale"><span>1 yr</span><span>10 yrs</span><span>20 yrs</span><span>30 yrs</span><span>40 yrs</span></div>
+              </div>
+              <div class="reveal-box" id="reveal-g1" aria-live="polite"></div>
+            </div>
+
+            <div class="guess-card is-accent">
+              <label class="guess-q" for="slider-g2">
+                Out of 100 Manhattan NYCHA apartments, how many hold one person alone in a two-bedroom or larger?
+              </label>
+              <div class="guess-readout">
+                <span class="quiet" style="font-size:0.84rem;">Your guess:</span>
+                <span class="guess-val accent" id="g2-out">8 of 100</span>
+              </div>
+              <div>
+                <input type="range" id="slider-g2" min="0" max="60" step="1" value="8" style="--slider-fill-color: var(--accent);" aria-valuetext="8 out of 100" />
+                <div class="guess-scale"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+              </div>
+              <div class="reveal-box" id="reveal-g2" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-primary" id="btn-reveal">Check guesses</button>
+            <a href="#step-3" class="btn-ghost">Skip to the salary calculator ↓</a>
+          </div>
+
+          <!-- 10x10 WAFFLE: OCCUPIED STOCK VS. 2022 NEW LEASES -->
+          <div class="access-stage" id="access-stage">
+            <div class="access-hdr">
+              <div>
+                <span class="micro" style="margin-bottom:0.2rem;">100 Representative Apartments · <span id="geo-label-waffle">Manhattan</span></span>
+                <h3 class="access-title">Occupied stock vs. what actually opens up to newcomers</h3>
+              </div>
+              <div class="seg-toggle" role="group" aria-label="Toggle occupied stock vs 2022 new leases">
+                <button type="button" class="seg-btn" data-waffle="lease22" aria-pressed="true">2022 New Leases</button>
+                <button type="button" class="seg-btn" data-waffle="stock" aria-pressed="false">All Occupied Stock</button>
+              </div>
+            </div>
+
+            <div class="waffle-wrap">
+              <div class="waffle-grid" id="waffle-grid" aria-hidden="true"></div>
+              <span class="waffle-cap" id="waffle-cap">Each square = 1 of 100 apartments</span>
+            </div>
+
+            <div class="access-rows" id="access-rows"></div>
+          </div>
+        </section>
+
+        <!-- SECTION 03: 211-CAMPUS MAP × PRE-TAX BREAK-EVEN SALARY -->
+        <section class="step" id="step-3" aria-labelledby="h-step3">
+          <div class="section-bar">
+            <div>
+              <p class="micro">03 · Campus Ledger &amp; Break-Even Salary</p>
+              <h2 id="h-step3">The pre-tax salary needed to break even.</h2>
+            </div>
+            <div class="geo-inline" role="group" aria-label="Filter by borough">
+              <button type="button" class="geo-btn" data-geo="nyc" aria-pressed="false">All NYC</button>
+              <button type="button" class="geo-btn" data-geo="manhattan" aria-pressed="true">Manhattan</button>
+              <button type="button" class="geo-btn" data-geo="brooklyn" aria-pressed="false">Brooklyn</button>
+              <button type="button" class="geo-btn" data-geo="bronx" aria-pressed="false">Bronx</button>
+              <button type="button" class="geo-btn" data-geo="queens" aria-pressed="false">Queens</button>
+              <button type="button" class="geo-btn" data-geo="staten_island" aria-pressed="false">Staten Is.</button>
+            </div>
+          </div>
+          <p class="lead">
+            Because rent is paid after taxes, covering the gap takes more in gross salary than the raw rent difference. Select a borough, a campus on the map, or a row in the table.
+          </p>
+
+          <div class="map-twin-stage">
+            <div class="stage-panel">
+              <div>
+                <h3 class="panel-title">211 NYCHA Campuses · <span id="geo-label-map">Manhattan</span></h3>
+                <span class="panel-sub">Click any borough, dot, or row below to compare one campus against its block</span>
+              </div>
+
+              <div class="map-box">
+                <svg class="nyc-map" id="nyc-map" viewBox="0 0 420 420" role="img" aria-label="Map of New York City boroughs and 211 NYCHA public housing campuses"></svg>
+                <div class="map-legend">
+                  <span>Borough rent gap: <span class="grad-bar"></span> wider</span>
+                  <span>● NYCHA campus</span>
+                </div>
+              </div>
+
+              <div class="pin-spotlight" id="pin-spotlight"></div>
+
+              <div class="campus-table-wrap">
+                <table class="campus-table" aria-label="Five NYCHA campuses compared with surrounding market rent">
+                  <thead>
+                    <tr>
+                      <th scope="col">Campus</th>
+                      <th scope="col">Units</th>
+                      <th scope="col">NYCHA</th>
+                      <th scope="col">Market</th>
+                      <th scope="col">Annual Gap</th>
+                    </tr>
+                  </thead>
+                  <tbody id="campus-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="stage-panel">
+              <div>
+                <h3 class="panel-title">Pre-tax salary needed to break even</h3>
+                <span class="panel-sub" id="twin-geo-sub">Recent market-rate renter vs. NYCHA</span>
+              </div>
+
+              <div class="salary-bar">
+                <div class="salary-top">
+                  <label for="slider-salary" style="font-size:0.84rem; font-weight:700; color:var(--quiet);">Your current salary:</label>
+                  <span class="salary-big" id="salary-out">$65,000<span style="font-size:0.82rem; color:var(--quiet); font-weight:400;">/yr</span></span>
+                </div>
+                <div class="preset-row" role="group" aria-label="Quick salary buttons">
+                  <button type="button" class="sal-pill" data-sal="65000" aria-pressed="true">$65K</button>
+                  <button type="button" class="sal-pill" data-sal="95000" aria-pressed="false">$95K</button>
+                  <button type="button" class="sal-pill" data-sal="130000" aria-pressed="false">$130K</button>
+                  <button type="button" class="sal-pill" data-sal="180000" aria-pressed="false">$180K</button>
+                </div>
+                <input type="range" id="slider-salary" min="45000" max="250000" step="5000" value="65000" style="--slider-fill-color: var(--accent);" aria-valuetext="65000 dollars per year" />
+              </div>
+
+              <div class="breakeven-slip" id="breakeven-hero" aria-live="polite"></div>
+
+              <div class="sal-compare" id="sal-compare"></div>
+
+              <div class="gap-strip" id="gap-strip"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 04: SUMMARY LEDGER & RECEIPTS -->
+        <section class="step" id="step-4" aria-labelledby="h-step4">
+          <p class="micro">04 · Summary Ledger · <span id="geo-label-s4">Manhattan</span></p>
+          <h2 id="h-step4">Totals across <span id="geo-devs-s4">67</span> NYCHA campuses.</h2>
+          <div class="ledger-grid" id="ledger-grid"></div>
+
+          <details class="receipts" id="receipts-details">
+            <summary>Sources, 80-replicate 95% confidence intervals, and raw data</summary>
+            <div class="receipts-body">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-top:0.85rem;">
+                <p class="quiet" style="margin:0; font-size:0.8rem; max-width:74ch;">
+                  Rent, tenure, lease-access, and bedroom-allocation figures come from a 100% <code>CONTROL</code>-matched join of the official 2023 NYC Housing and Vacancy Survey (NYCHVS) All Units, Occupied, and Person PUFs using HPD's 80-replicate Successive-Difference Replication variance method (<code>FW1..FW80</code>, multiplier <code>4/80 = 0.05</code>, 95% <code>z = 1.96</code>).
+                  Recent market-rate renters are unassisted market households (<code>CSR=80</code>, explicit no rental assistance or voucher) who moved in during 2021–2022.
+                  Pre-tax break-even salary uses a 32% marginal combined federal + NY State + NYC local income tax rate (<code>annual_rent_gap / 0.68</code>).
+                  Campus rents pair official 2026 NYCHA Development Data Book (DDB) actual average gross rents with June 2026 Zillow ZORI (or FY26 HUD SAFMR) ZIP-level market comparators.
+                  Aggregate below-market rent gap sums <code>(market − NYCHA rent) × 12 × units</code> across mapped campuses — a market-rent valuation gap, not direct cash expenditure.
+                </p>
+                <button type="button" class="btn-ghost" id="btn-download-json">Download JSON</button>
+              </div>
+
+              <div tabindex="0" role="region" aria-labelledby="receipt-cap" class="table-wrapper">
+                <table class="receipt-table">
+                  <caption id="receipt-cap">Exact 2023 NYCHVS estimates and 80-replicate 95% SDR confidence intervals</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Group</th>
+                      <th scope="col">n (HH)</th>
+                      <th scope="col">Weighted HH</th>
+                      <th scope="col">Med Rent [95% CI]</th>
+                      <th scope="col">Med Stay</th>
+                      <th scope="col">1p in 2BR+ [95% CI]</th>
+                      <th scope="col">Roommates [95% CI]</th>
+                    </tr>
+                  </thead>
+                  <tbody id="receipt-tbody"></tbody>
+                </table>
+              </div>
+
+              <div class="prov-grid" id="prov-grid"></div>
+            </div>
+          </details>
+        </section>
       </main>
-      <div class="hover-card" id="hover-card" hidden role="tooltip"></div>
     </div>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

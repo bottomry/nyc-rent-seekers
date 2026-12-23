@@ -47,6 +47,7 @@ web-build:
 	@if [ -d web/public/data/protection ]; then mkdir -p dist/app/data/protection && cp -R web/public/data/protection/. dist/app/data/protection/; fi
 	@if [ -d web/public/data/comparisons ]; then mkdir -p dist/app/data/comparisons && cp -R web/public/data/comparisons/. dist/app/data/comparisons/; fi
 	@if [ -f web/public/data/demo-bundle.json ]; then mkdir -p dist/app/data && cp web/public/data/demo-bundle.json dist/app/data/; fi
+	@if [ -f web/public/data/audit.json ]; then mkdir -p dist/app/data && cp web/public/data/audit.json dist/app/data/; fi
 	@if [ -f web/public/status.json ]; then cp web/public/status.json dist/app/status.json; \
 	elif [ -f dist/status.json ]; then cp dist/status.json dist/app/status.json; fi
 	@test -f dist/app/data/nychvs/estimates.json
@@ -96,14 +97,7 @@ test: test-isolation
 	$(NPM) run typecheck
 	$(MAKE) web-build
 	@node tests/browser/smoke.mjs --app-only
-	@node tests/browser/protection.mjs
-	@node tests/browser/household-space.mjs
-	@node tests/browser/housing-access.mjs
-	@node tests/browser/figures.mjs
 	@node tests/browser/visible-uncertainty.mjs
-	@node tests/browser/drawer-difference-precision.mjs
-	@node tests/browser/neighborhood-state.mjs
-	@node tests/browser/intuition-pumps.mjs
 	@node scripts/static-edge-load.mjs
 
 test-isolation:

@@ -85,7 +85,6 @@ def test_analytical_ui_release_gate_runs_required_checks():
         ("make", "web-build"),
         ("node", "tests/browser/smoke.mjs", "--app-only"),
         ("node", "tests/browser/visible-uncertainty.mjs"),
-        ("node", "tests/browser/drawer-difference-precision.mjs"),
         ("uv", "run", "pytest", "tests/unit/test_edge_hardening.py", "-q"),
         ("node", "scripts/static-edge-load.mjs"),
     ):
