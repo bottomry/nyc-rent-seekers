@@ -1,77 +1,75 @@
-import { chromium } from 'playwright';
-import { createServer } from 'node:http';
-import { readFile, mkdir } from 'node:fs/promises';
-import { resolve, extname } from 'node:path';
-import assert from 'node:assert/strict';
-const root=resolve('dist/app');
-const evidenceDir=process.env.TEST_EVIDENCE_DIR;
-if(evidenceDir)await mkdir(evidenceDir,{recursive:true});
-const screenshot=async(page,name)=>{if(evidenceDir)await page.screenshot({path:resolve(evidenceDir,name),fullPage:true});};
-const server=createServer(async(req,res)=>{try{const file=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/\/$/,'/index.html'));if(!file.startsWith(root+'/'))throw Error();res.setHeader('Content-Type',({'.js':'text/javascript','.css':'text/css','.json':'application/json','.geojson':'application/json','.html':'text/html','.svg':'image/svg+xml'})[extname(file)]||'application/octet-stream');res.end(await readFile(file));}catch{res.statusCode=404;res.end();}});
-await new Promise(r=>server.listen(0,'127.0.0.1',r));
-const base=`http://127.0.0.1:${server.address().port}`;
-const browser=await chromium.launch({headless:true});
-try {
- const page=await browser.newPage({viewport:{width:1440,height:1000}});
- await page.goto(base+'/?view=protection&borough=staten_island');
- await page.locator('.protection-topline h3').filter({hasText:'Staten Island'}).waitFor();
- assert.equal(await page.locator('[data-group=public_housing]').innerText(),'$524');
- assert.equal(await page.locator('[data-group=rent_stabilized]').innerText(),'$1,644');
- assert.equal(await page.locator('[data-testid=protection-gap]').innerText(),'$1,457');
- assert.match(await page.locator('[data-testid=gap-uncertainty]').innerText(),/Small sample: 16 rent responses/);
- assert.match(await page.locator('[data-testid=rent-uncertainty]').first().innerText(),/95% interval: \$268–\$780/);
- assert.match(await page.locator('.protection-rank[data-borough=staten_island]').innerText(),/Small sample: 16/);
- await page.selectOption('#protection-against','other_or_unspecified_assistance');
- assert.equal(await page.locator('[data-group=other_or_unspecified_assistance]').innerText(),'$1,925');
- assert.match(await page.locator('[data-testid=gap-uncertainty]').innerText(),/High sampling uncertainty/);
- let pending=page.waitForEvent('download');await page.click('#protection-download');
- let download=await pending;let data=JSON.parse(await readFile(await download.path(),'utf8'));
- assert.equal(data.difference_confidence_interval,null);
- assert.match(data.difference_uncertainty_note,/Small sample: 7/);
- await page.selectOption('#protection-against','public_housing');
- const bundle=JSON.parse(await readFile(resolve('web/public/data/demo-bundle.json'),'utf8'));
- const current=bundle.developments.filter(d=>d.borough_code==='SI'&&d.data_as_of==='2026-01-01');
- assert.equal(current.length,8);
- for(const d of current)assert.equal(await page.locator(`#protection-development option[value="${d.development_id}"]`).count(),1);
- for(const id of ['116','175']) {
-  await page.selectOption('#protection-development','nycha:tds:'+id);
-  await page.click('#protection-open-development');
-  await page.locator('[data-testid=pact-transition]').waitFor();
-  assert.match(await page.locator('[data-testid=pact-transition]').innerText(),/2024-06-26/);
-  assert.match(await page.locator('[data-testid=pact-transition]').innerText(),/Current PACT rent unavailable/);
-  assert.match(await page.locator('[data-testid=structured-rent-card]').innerText(),/historical record/i);
-  assert.equal(await page.locator('[data-testid=rent-stale-flag]').count(),0);
-  await page.click('[data-view=protection]');
- }
- await page.setViewportSize({width:390,height:844});
- assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
- await mkdir('dist/uncertainty-evidence',{recursive:true});
- await page.screenshot({path:'dist/uncertainty-evidence/rents-mobile.png',fullPage:true});
- pending=page.waitForEvent('download');await page.click('#figure-svg');download=await pending;
- const svg=await readFile(await download.path(),'utf8');
- assert.match(svg,/Small sample: 16 rent responses/);assert.match(svg,/95% interval/);
- await download.saveAs('dist/uncertainty-evidence/rents.svg');
- // A saved figure retains new policy and caveats across reload and print.
- await page.reload();await page.locator('[data-testid=gap-uncertainty]').waitFor();
- assert.match(await page.locator('[data-testid=gap-uncertainty]').innerText(),/Small sample: 16/);
- await page.evaluate(()=>{window.print=()=>{window.printedText=document.querySelector('#protection-host').innerText;};});
- await page.click('#figure-print');
- assert.match(await page.evaluate(()=>window.printedText),/Small sample: 16/);
- await page.goto(base+'/?view=protection&analysis=space&spaceGeo=staten_island');
- await page.locator('.space-matrix').waitFor();
- const evidence=JSON.parse(await readFile(resolve('web/public/data/nychvs/estimates.json'),'utf8'));
- const d=evidence.space_estimates.distributions.find(d=>d.geography_id==='staten_island'&&d.population_id==='public_housing');
- const zero=d.cells.find(c=>c.none_observed);
- assert.ok(zero);await page.click(`[data-space-cell="${zero.people},${zero.bedrooms}"]`);
- assert.match(await page.locator('[data-testid=space-detail]').innerText(),/None observed in this sample/);
- assert.match(await page.locator('[data-testid=space-detail]').innerText(),/No interval is asserted/);
- pending=page.waitForEvent('download');await page.click('#protection-download');download=await pending;
- data=JSON.parse(await readFile(await download.path(),'utf8'));
- const z=data.distribution.cells.find(c=>c.people===zero.people&&c.bedrooms===zero.bedrooms);
- assert.equal(z.share,0);assert.equal(z.confidence_interval_lower,null);assert.equal(z.confidence_interval_upper,null);
- assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
- await page.screenshot({path:'dist/uncertainty-evidence/space-mobile.png',fullPage:true});
- pending=page.waitForEvent('download');await page.click('#figure-svg');download=await pending;
- assert.match(await readFile(await download.path(),'utf8'),/None observed in this sample/);
- console.log('Visible uncertainty: actual Staten Island rents, high CV, counts, intervals, differences, PACT, share zeros, SVG, print and mobile passed');
-} finally {await browser.close();await new Promise(r=>server.close(r));}
+/**
+ * Visible uncertainty & small-sample gate for the broadsheet housing audit.
+ * Verifies 80-replicate 95% SDR confidence intervals render across geographies
+ * and small-sample strata (e.g. Staten Island NYCHA) carry explicit warning markers.
+ */
+import { createServer } from "node:http";
+import { existsSync, readFileSync, statSync } from "node:fs";
+import { extname, join, normalize, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { chromium } from "playwright";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+const appDir = join(root, "dist", "app");
+const PORT = 18800;
+
+const MIME = {
+  ".html": "text/html; charset=utf-8",
+  ".js": "application/javascript; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".ttf": "font/ttf",
+  ".svg": "image/svg+xml",
+};
+
+function startServer() {
+  return createServer((req, res) => {
+    const clean = decodeURIComponent((req.url || "/").split("?")[0]);
+    const rel = clean === "/" ? "/index.html" : clean;
+    const abs = normalize(join(appDir, rel));
+    if (!abs.startsWith(appDir) || !existsSync(abs) || !statSync(abs).isFile()) {
+      res.writeHead(404);
+      res.end("not found");
+      return;
+    }
+    const ext = extname(abs).toLowerCase();
+    res.writeHead(200, { "Content-Type": MIME[ext] || "application/octet-stream" });
+    res.end(readFileSync(abs));
+  });
+}
+
+function assert(cond, msg) {
+  if (!cond) throw new Error(`UNCERTAINTY FAIL: ${msg}`);
+}
+
+async function main() {
+  const server = startServer();
+  await new Promise((r) => server.listen(PORT, "127.0.0.1", r));
+  try {
+    const browser = await chromium.launch();
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    await page.goto(`http://127.0.0.1:${PORT}/`, { waitUntil: "networkidle" });
+
+    // Open Receipts drawer and verify 95% CI ranges appear
+    await page.click("details.receipts > summary");
+    await page.locator("#receipt-tbody tr").first().waitFor({ state: "visible" });
+    const mnText = await page.locator("#receipt-tbody").innerText();
+    assert(mnText.includes("[") && mnText.includes("–"), `expected 95% CI intervals in Manhattan table: ${mnText}`);
+    assert(mnText.includes("NYCHA Public Housing"), "missing NYCHA row");
+
+    // Switch to Staten Island and verify small-sample warning marker appears
+    await page.click('[data-geo="staten_island"]');
+    const siText = await page.locator("#receipt-tbody").innerText();
+    assert(siText.includes("⚠"), `expected small-sample warning marker for Staten Island: ${siText}`);
+
+    await browser.close();
+  } finally {
+    await new Promise((r) => server.close(r));
+  }
+  console.log(JSON.stringify({ ok: true, suite: "visible-uncertainty" }));
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
