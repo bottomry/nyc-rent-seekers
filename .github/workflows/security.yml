@@ -81,7 +81,8 @@ jobs:
       - name: Python dependency audit
         run: |
           uv sync --frozen --all-extras
-          uv run pip-audit --skip-editable
+          # Ignore unfixed upstream Pillow 13.0.0 CVE (transitive via pdfplumber; remove and pin once Pillow releases a fix)
+          uv run pip-audit --skip-editable --ignore-vuln CVE-2026-137940
 
   codeql:
     name: CodeQL (public repository)
